@@ -22,7 +22,7 @@
     "market_cap_usd": 142.72,
     "view": "中性:1月 -10.91%、3月 -19.74%。RSI 44",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "abbott_libre": {
     "ticker": "ABT",
@@ -50,7 +50,7 @@
     "market_cap_usd": 187.0,
     "view": "中性:1月 5.29%、3月 -3.32%。RSI 44",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "abbvie": {
     "ticker": "ABBV",
@@ -81,7 +81,7 @@
     "market_cap_usd": 515.79,
     "view": "突破前夕:MACD/量能轉強,RSI 51。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "absci": {
     "ticker": "ABSI",
@@ -109,7 +109,7 @@
     "market_cap_usd": 1.64,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "adobe": {
     "ticker": "ADBE",
@@ -135,7 +135,7 @@
     "market_cap_usd": 91.38,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "adobe_acrobat": {
     "ticker": "ADBE",
@@ -161,109 +161,114 @@
     "market_cap_usd": null,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "advantest": {
     "ticker": "6857.T",
-    "price": 26585.0,
-    "return_1w": -1.7,
-    "return_1m": -21.49,
-    "return_3m": -22.83,
-    "return_1y": 36.51,
-    "rsi": 47.0,
-    "ma_50": 32753.37,
-    "ma_200": 29441.03,
+    "price": 28180.0,
+    "return_1w": 16.18,
+    "return_1m": -19.32,
+    "return_3m": -18.08,
+    "return_1y": 41.3,
+    "rsi": 49.6,
+    "ma_50": 32683.49,
+    "ma_200": 29460.74,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (47)",
-      "MACD 動能轉強"
+      "RSI 中性回升區 (50)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -36.7,
-    "market_cap_usd": 120.34,
-    "view": "⚠ 下跌趨勢:1月 -21.49%、3月 -22.83%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -32.9,
+    "market_cap_usd": 127.47,
+    "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "ajinomoto": {
     "ticker": "2802.T",
-    "price": 4116.0,
-    "return_1w": 0.17,
-    "return_1m": -19.45,
-    "return_3m": -22.95,
-    "return_1y": 8.75,
-    "rsi": 44.2,
-    "ma_50": 4832.39,
-    "ma_200": 4944.51,
+    "price": 4259.0,
+    "return_1w": 11.52,
+    "return_1m": -16.96,
+    "return_3m": -22.12,
+    "return_1y": 13.2,
+    "rsi": 43.3,
+    "ma_50": 4818.61,
+    "ma_200": 4948.49,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (44)",
-      "MACD 動能轉強"
+      "RSI 中性回升區 (43)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -34.7,
-    "market_cap_usd": 24.56,
-    "view": "⚠ 下跌趨勢:1月 -19.45%、3月 -22.95%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -32.5,
+    "market_cap_usd": 25.39,
+    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "akeso": {
     "ticker": "9926.HK",
-    "price": 57.4,
-    "return_1w": 1.23,
-    "return_1m": -31.26,
-    "return_3m": -39.8,
-    "return_1y": -46.36,
-    "rsi": 14.6,
-    "ma_50": 86.01,
-    "ma_200": 102.22,
+    "price": 59.55,
+    "return_1w": 5.12,
+    "return_1m": -26.93,
+    "return_3m": -33.76,
+    "return_1y": -47.07,
+    "rsi": 17.8,
+    "ma_50": 85.38,
+    "ma_200": 102.01,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
+    "early_signals": [
+      "MACD 動能轉強",
+      "盤整後突破 (1週走強)"
+    ],
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -61.8,
+    "market_cap_usd": 7.0,
+    "view": "⚠ 下跌趨勢:1月 -26.93%、3月 -33.76%。已破 200日均線",
+    "view_type": "downtrend",
+    "updated": "2026-11-30"
+  },
+  "alchip": {
+    "ticker": "3661.TW",
+    "price": 3950.0,
+    "return_1w": 10.96,
+    "return_1m": 15.33,
+    "return_3m": 2.86,
+    "return_1y": 22.49,
+    "rsi": 57.2,
+    "ma_50": 3655.5,
+    "ma_200": 3748.9,
+    "signals": [
+      "價格突破 50日均線",
+      "1月強勢 +15.33%",
+      "RSI 強勢區 (57)"
+    ],
+    "bullish_score": 3,
+    "rapid_rise": true,
     "early_signals": [
       "MACD 動能轉強"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -63.2,
-    "market_cap_usd": 6.75,
-    "view": "⚠ 下跌趨勢:1月 -31.26%、3月 -39.8%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
-  },
-  "alchip": {
-    "ticker": "3661.TW",
-    "price": 3595.0,
-    "return_1w": 10.96,
-    "return_1m": -2.31,
-    "return_3m": -8.51,
-    "return_1y": 0.36,
-    "rsi": 56.6,
-    "ma_50": 3643.6,
-    "ma_200": 3745.38,
-    "signals": [
-      "RSI 強勢區 (57)"
-    ],
-    "bullish_score": 1,
-    "rapid_rise": false,
-    "early_signals": [
-      "盤整後突破 (1週走強)"
-    ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -35.8,
-    "market_cap_usd": 9.43,
-    "view": "中性:1月 -2.31%、3月 -8.51%。RSI 57",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -29.4,
+    "market_cap_usd": 10.36,
+    "view": "強勢上漲:1月 +15.33%、3月 +2.86%。距 52週高點 -29.4%,動能延續",
+    "view_type": "strong_uptrend",
+    "updated": "2026-11-30"
   },
   "altimmune_mech": {
     "ticker": "ALT",
@@ -288,7 +293,7 @@
     "market_cap_usd": 0.3,
     "view": "⚠ 下跌趨勢:1月 -26.67%、3月 -50.48%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amazon": {
     "ticker": "AMZN",
@@ -315,7 +320,7 @@
     "market_cap_usd": 2747.83,
     "view": "區間整理:1月 -0.19%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amd": {
     "ticker": "AMD",
@@ -341,7 +346,7 @@
     "market_cap_usd": 693.05,
     "view": "⚠ 趨勢轉弱:1週 -13.22% 跌破 200日均線。RSI 47。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amgen_mech": {
     "ticker": "AMGN",
@@ -370,7 +375,7 @@
     "market_cap_usd": 256.3,
     "view": "強勢上漲:1月 +5.53%、3月 +10.27%。距 52週高點 -1.5%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amkor": {
     "ticker": "AMKR",
@@ -396,7 +401,7 @@
     "market_cap_usd": 8.51,
     "view": "⚠ 下跌趨勢:1月 -18.67%、3月 -28.17%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amphenol": {
     "ticker": "APH",
@@ -423,7 +428,7 @@
     "market_cap_usd": 185.54,
     "view": "中性:1月 -7.19%、3月 -4.58%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "amwell": {
     "ticker": "AMWL",
@@ -449,7 +454,7 @@
     "market_cap_usd": 0.17,
     "view": "⚠ 下跌趨勢:1月 -23.51%、3月 -9.47%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "analog_devices": {
     "ticker": "ADI",
@@ -475,34 +480,35 @@
     "market_cap_usd": 167.66,
     "view": "⚠ 下跌趨勢:1月 -19.21%、3月 -4.07%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "andes": {
     "ticker": "6533.TW",
-    "price": 201.0,
-    "return_1w": 3.61,
-    "return_1m": -29.47,
-    "return_3m": -25.28,
-    "return_1y": -23.86,
-    "rsi": 45.4,
-    "ma_50": 267.82,
-    "ma_200": 231.92,
+    "price": 218.5,
+    "return_1w": 8.17,
+    "return_1m": -21.26,
+    "return_3m": -18.62,
+    "return_1y": -18.32,
+    "rsi": 47.9,
+    "ma_50": 267.7,
+    "ma_200": 231.78,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (45)",
-      "MACD 動能轉強"
+      "RSI 中性回升區 (48)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -45.2,
-    "market_cap_usd": 0.35,
-    "view": "⚠ 下跌趨勢:1月 -29.47%、3月 -25.28%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -40.4,
+    "market_cap_usd": 0.38,
+    "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "ansys": {
     "ticker": "SNPS",
@@ -528,7 +534,7 @@
     "market_cap_usd": 80.5,
     "view": "中性:1月 -12.83%、3月 -5.09%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "apple": {
     "ticker": "AAPL",
@@ -558,7 +564,7 @@
     "market_cap_usd": 5232.6,
     "view": "突破前夕:MACD/量能轉強,RSI 66。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "apple_health": {
     "ticker": "AAPL",
@@ -588,7 +594,7 @@
     "market_cap_usd": 5232.6,
     "view": "突破前夕:MACD/量能轉強,RSI 66。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "applied_materials": {
     "ticker": "AMAT",
@@ -612,7 +618,7 @@
     "market_cap_usd": 255.57,
     "view": "⚠ 下跌趨勢:1月 -22.47%、3月 -30.14%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "applovin": {
     "ticker": "APP",
@@ -641,7 +647,7 @@
     "market_cap_usd": 122.05,
     "view": "強勢上漲:1月 +53.56%、3月 +25.63%。距 52週高點 -45.9%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "arista": {
     "ticker": "ANET",
@@ -668,7 +674,7 @@
     "market_cap_usd": 220.37,
     "view": "回檔整理:1週 -7.84%,價格仍在 200日均線之上。RSI 52,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "arm": {
     "ticker": "ARM",
@@ -692,7 +698,7 @@
     "market_cap_usd": 183.22,
     "view": "⚠ 下跌趨勢:1月 -27.28%、3月 -28.24%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "arvinas": {
     "ticker": "ARVN",
@@ -720,18 +726,18 @@
     "market_cap_usd": 0.48,
     "view": "中性:1月 -2.89%、3月 -19.61%。RSI 67",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ase": {
     "ticker": "3711.TW",
-    "price": 514.0,
-    "return_1w": 12.47,
-    "return_1m": -24.74,
-    "return_3m": -13.18,
-    "return_1y": 135.77,
-    "rsi": 44.6,
-    "ma_50": 633.42,
-    "ma_200": 542.97,
+    "price": 563.0,
+    "return_1w": 16.8,
+    "return_1m": -15.72,
+    "return_3m": -6.94,
+    "return_1y": 164.25,
+    "rsi": 45.2,
+    "ma_50": 632.84,
+    "ma_200": 544.24,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -739,27 +745,27 @@
     "rapid_rise": false,
     "early_signals": [
       "RSI 中性回升區 (45)",
-      "MACD 動能轉強",
+      "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -32.8,
-    "market_cap_usd": 68.94,
+    "dist_from_52w_high": -26.4,
+    "market_cap_usd": 75.52,
     "view": "突破前夕:MACD/量能轉強,RSI 45。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "asia_vital": {
     "ticker": "3017.TW",
-    "price": 2805.0,
-    "return_1w": 27.21,
-    "return_1m": -9.66,
-    "return_3m": -11.09,
-    "return_1y": 98.71,
-    "rsi": 54.3,
-    "ma_50": 3068.6,
-    "ma_200": 2584.3,
+    "price": 3020.0,
+    "return_1w": 27.7,
+    "return_1m": -2.42,
+    "return_3m": -9.58,
+    "return_1y": 121.75,
+    "rsi": 53.8,
+    "ma_50": 3066.7,
+    "ma_200": 2591.97,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "RSI 強勢區 (54)"
@@ -769,26 +775,27 @@
     "early_signals": [
       "RSI 中性回升區 (54)",
       "MACD 黃金交叉 (剛轉多)",
+      "長期上升通道整理",
       "盤整後突破 (1週走強)"
     ],
-    "early_score": 3,
+    "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -24.2,
-    "market_cap_usd": 33.45,
+    "dist_from_52w_high": -18.4,
+    "market_cap_usd": 36.02,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "asm_international": {
     "ticker": "ASM.AS",
-    "price": 618.6,
-    "return_1w": -3.28,
-    "return_1m": -21.66,
-    "return_3m": -21.3,
-    "return_1y": 22.25,
+    "price": 626.2,
+    "return_1w": -9.59,
+    "return_1m": -14.2,
+    "return_3m": -21.49,
+    "return_1y": 21.55,
     "rsi": 43.3,
-    "ma_50": 761.62,
-    "ma_200": 810.05,
+    "ma_50": 757.62,
+    "ma_200": 809.62,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
@@ -797,11 +804,11 @@
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -43.4,
-    "market_cap_usd": 33.12,
-    "view": "⚠ 下跌趨勢:1月 -21.66%、3月 -21.3%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -42.7,
+    "market_cap_usd": 33.31,
+    "view": "⚠ 趨勢轉弱:1週 -9.59% 跌破 200日均線。RSI 43。需確認支撐",
+    "view_type": "broken_trend",
+    "updated": "2026-11-30"
   },
   "asml": {
     "ticker": "ASML",
@@ -828,33 +835,33 @@
     "market_cap_usd": 510.99,
     "view": "⚠ 下跌趨勢:1月 -20.27%、3月 -21.73%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "asmpt": {
     "ticker": "0522.HK",
-    "price": 86.7,
-    "return_1w": 5.93,
-    "return_1m": -23.41,
-    "return_3m": -46.12,
-    "return_1y": 23.28,
-    "rsi": 44.9,
-    "ma_50": 127.71,
-    "ma_200": 146.85,
+    "price": 92.3,
+    "return_1w": 9.69,
+    "return_1m": -12.1,
+    "return_3m": -43.72,
+    "return_1y": 31.89,
+    "rsi": 46.7,
+    "ma_50": 126.36,
+    "ma_200": 146.84,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (45)",
+      "RSI 中性回升區 (47)",
       "MACD 動能轉強",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -64.3,
-    "market_cap_usd": 4.64,
-    "view": "突破前夕:MACD/量能轉強,RSI 45。早期介入機會",
+    "dist_from_52w_high": -62.0,
+    "market_cap_usd": 4.94,
+    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "astera_labs": {
     "ticker": "ALAB",
@@ -882,7 +889,7 @@
     "market_cap_usd": 35.88,
     "view": "⚠ 下跌趨勢:1月 -30.4%、3月 -28.55%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "astrazeneca_glp1": {
     "ticker": "AZN",
@@ -909,7 +916,7 @@
     "market_cap_usd": 284.89,
     "view": "中性:1月 8.37%、3月 12.9%。RSI 45",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "asts": {
     "ticker": "ASTS",
@@ -935,7 +942,7 @@
     "market_cap_usd": 8.05,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "atlassian": {
     "ticker": "TEAM",
@@ -963,7 +970,7 @@
     "market_cap_usd": 23.21,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "autodesk": {
     "ticker": "ADSK",
@@ -992,7 +999,7 @@
     "market_cap_usd": 52.64,
     "view": "突破前夕:MACD/量能轉強,RSI 42。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "autolus": {
     "ticker": "AUTL",
@@ -1016,33 +1023,31 @@
     "market_cap_usd": 0.27,
     "view": "⚠ 下跌趨勢:1月 -38.71%、3月 -57.31%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bachem": {
     "ticker": "BANB.SW",
-    "price": 64.5,
-    "return_1w": -15.35,
-    "return_1m": -23.53,
-    "return_3m": -14.06,
-    "return_1y": 26.98,
-    "rsi": 21.5,
-    "ma_50": 80.43,
-    "ma_200": 72.95,
+    "price": 64.25,
+    "return_1w": -17.89,
+    "return_1m": -23.56,
+    "return_3m": -16.29,
+    "return_1y": 25.51,
+    "rsi": 21.6,
+    "ma_50": 80.1,
+    "ma_200": 72.96,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
-    "early_signals": [
-      "成交量爆量"
-    ],
-    "early_score": 1,
+    "early_signals": [],
+    "early_score": 0,
     "early_signal": false,
-    "dist_from_52w_high": -25.0,
-    "market_cap_usd": 5.78,
-    "view": "⚠ 趨勢轉弱:1週 -15.35% 跌破 200日均線。RSI 22。需確認支撐",
+    "dist_from_52w_high": -25.3,
+    "market_cap_usd": 5.74,
+    "view": "⚠ 趨勢轉弱:1週 -17.89% 跌破 200日均線。RSI 22。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bae_systems": {
     "ticker": "BAESY",
@@ -1070,35 +1075,34 @@
     "market_cap_usd": 73.83,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bayer_kerendia": {
     "ticker": "BAYN.DE",
-    "price": 52.86,
-    "return_1w": -0.94,
-    "return_1m": 10.22,
-    "return_3m": 8.14,
-    "return_1y": 55.23,
-    "rsi": 31.2,
-    "ma_50": 49.44,
-    "ma_200": 44.46,
+    "price": 53.48,
+    "return_1w": 0.94,
+    "return_1m": 5.73,
+    "return_3m": 8.74,
+    "return_1y": 56.59,
+    "rsi": 32.3,
+    "ma_50": 49.53,
+    "ma_200": 44.5,
     "signals": [
       "黃金交叉 (50日 > 200日)",
-      "價格突破 50日均線",
-      "1月強勢 +10.22%"
+      "價格突破 50日均線"
     ],
-    "bullish_score": 4,
+    "bullish_score": 3,
     "rapid_rise": false,
     "early_signals": [
-      "接近 52週高點 (-8.6%)"
+      "接近 52週高點 (-7.5%)"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -8.6,
-    "market_cap_usd": 56.98,
-    "view": "中性:1月 10.22%、3月 8.14%。RSI 31",
+    "dist_from_52w_high": -7.5,
+    "market_cap_usd": 57.28,
+    "view": "中性:1月 5.73%、3月 8.74%。RSI 32",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "beam": {
     "ticker": "BEAM",
@@ -1124,31 +1128,31 @@
     "market_cap_usd": 2.48,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "besi": {
     "ticker": "BESI.AS",
-    "price": 140.4,
-    "return_1w": -1.61,
-    "return_1m": -14.05,
-    "return_3m": -25.77,
-    "return_1y": 2.75,
-    "rsi": 45.9,
-    "ma_50": 164.36,
-    "ma_200": 212.09,
+    "price": 142.8,
+    "return_1w": -8.4,
+    "return_1m": -7.27,
+    "return_3m": -25.82,
+    "return_1y": 2.97,
+    "rsi": 45.0,
+    "ma_50": 163.44,
+    "ma_200": 211.88,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (46)"
+      "RSI 中性回升區 (45)"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -57.2,
-    "market_cap_usd": 12.19,
-    "view": "中性:1月 -14.05%、3月 -25.77%。RSI 46",
+    "dist_from_52w_high": -56.5,
+    "market_cap_usd": 12.31,
+    "view": "中性:1月 -7.27%、3月 -25.82%。RSI 45",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bill_com": {
     "ticker": "BILL",
@@ -1177,7 +1181,7 @@
     "market_cap_usd": 5.3,
     "view": "強勢但偏高:1月 +28.55%、RSI 74 超買。技術面強但宜等回檔。3月 +22.7%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "biogen_leqembi": {
     "ticker": "BIIB",
@@ -1206,7 +1210,7 @@
     "market_cap_usd": 39.05,
     "view": "強勢上漲:1月 +8.26%、3月 +20.92%。距 52週高點 -2.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "biomarin": {
     "ticker": "BMRN",
@@ -1235,7 +1239,7 @@
     "market_cap_usd": 13.15,
     "view": "強勢但偏高:1月 +21.34%、RSI 81 超買。技術面強但宜等回檔。3月 +5.07%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "biontech_bntx": {
     "ticker": "BNTX",
@@ -1263,7 +1267,7 @@
     "market_cap_usd": 22.27,
     "view": "突破前夕:MACD/量能轉強,RSI 53。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "blackline": {
     "ticker": "BL",
@@ -1290,7 +1294,7 @@
     "market_cap_usd": 1.68,
     "view": "中性:1月 -14.56%、3月 -12.46%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "blacksky": {
     "ticker": "BKSY",
@@ -1312,7 +1316,7 @@
     "market_cap_usd": 0.71,
     "view": "中性:1月 -8.95%、3月 -26.58%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bms_opdivo": {
     "ticker": "BMY",
@@ -1341,7 +1345,7 @@
     "market_cap_usd": 124.93,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "booz_allen": {
     "ticker": "BAH",
@@ -1369,7 +1373,7 @@
     "market_cap_usd": 10.58,
     "view": "強勢上漲:1月 +7.16%、3月 +18.9%。距 52週高點 -16.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "boston_sci": {
     "ticker": "BSX",
@@ -1396,7 +1400,7 @@
     "market_cap_usd": 65.58,
     "view": "強勢上漲:1月 +6.65%、3月 +-3.39%。距 52週高點 -55.6%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "broadcom": {
     "ticker": "AVGO",
@@ -1422,7 +1426,7 @@
     "market_cap_usd": 1491.0,
     "view": "⚠ 趨勢轉弱:1週 -9.9% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "brookfield_renew": {
     "ticker": "BEPC",
@@ -1449,7 +1453,7 @@
     "market_cap_usd": 4.78,
     "view": "中性:1月 7.06%、3月 -0.68%。RSI 50",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "bwxt": {
     "ticker": "BWXT",
@@ -1474,7 +1478,7 @@
     "market_cap_usd": 10.68,
     "view": "中性:1月 -13.43%、3月 -23.56%。RSI 47",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cadence": {
     "ticker": "CDNS",
@@ -1499,7 +1503,7 @@
     "market_cap_usd": 83.39,
     "view": "中性:1月 -11.26%、3月 -10.72%。RSI 43",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cameco": {
     "ticker": "CCJ",
@@ -1523,7 +1527,7 @@
     "market_cap_usd": 27.86,
     "view": "⚠ 下跌趨勢:1月 -23.7%、3月 -36.04%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "caribou": {
     "ticker": "CRBU",
@@ -1548,7 +1552,7 @@
     "market_cap_usd": 0.04,
     "view": "⚠ 下跌趨勢:1月 -29.04%、3月 -78.58%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "caterpillar": {
     "ticker": "CAT",
@@ -1575,58 +1579,59 @@
     "market_cap_usd": 258.22,
     "view": "⚠ 下跌趨勢:1月 -21.26%、3月 -29.64%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "catl": {
     "ticker": "300750.SZ",
-    "price": 215.89,
-    "return_1w": -5.22,
-    "return_1m": -5.75,
-    "return_3m": -44.34,
-    "return_1y": -43.68,
-    "rsi": 26.4,
-    "ma_50": 261.86,
-    "ma_200": 357.04,
+    "price": 218.8,
+    "return_1w": -3.78,
+    "return_1m": -6.06,
+    "return_3m": -41.92,
+    "return_1y": -42.06,
+    "rsi": 28.0,
+    "ma_50": 259.62,
+    "ma_200": 356.46,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [],
     "early_score": 0,
     "early_signal": false,
-    "dist_from_52w_high": -53.8,
-    "market_cap_usd": 143.05,
-    "view": "中性:1月 -5.75%、3月 -44.34%。RSI 26",
+    "dist_from_52w_high": -53.2,
+    "market_cap_usd": 145.26,
+    "view": "中性:1月 -6.06%、3月 -41.92%。RSI 28",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "celltrion": {
     "ticker": "068270.KS",
-    "price": 221000.0,
-    "return_1w": 3.76,
-    "return_1m": 16.75,
-    "return_3m": 14.27,
-    "return_1y": 25.89,
-    "rsi": 58.1,
-    "ma_50": 194488.0,
-    "ma_200": 190656.29,
+    "price": 221500.0,
+    "return_1w": 9.65,
+    "return_1m": 15.61,
+    "return_3m": 15.79,
+    "return_1y": 25.03,
+    "rsi": 65.0,
+    "ma_50": 195368.0,
+    "ma_200": 190775.69,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "1月強勢 +16.75%",
-      "RSI 強勢區 (58)"
+      "1月強勢 +15.61%",
+      "RSI 強勢區 (65)"
     ],
     "bullish_score": 5,
     "rapid_rise": true,
     "early_signals": [
-      "接近 52週高點 (-7.5%)"
+      "MACD 黃金交叉 (剛轉多)",
+      "接近 52週高點 (-7.3%)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -7.5,
-    "market_cap_usd": 37.78,
-    "view": "強勢上漲:1月 +16.75%、3月 +14.27%。距 52週高點 -7.5%,動能延續",
+    "dist_from_52w_high": -7.3,
+    "market_cap_usd": 37.94,
+    "view": "強勢上漲:1月 +15.61%、3月 +15.79%。距 52週高點 -7.3%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cgembio": {
     "ticker": "CCCC",
@@ -1654,32 +1659,33 @@
     "market_cap_usd": 0.44,
     "view": "中性:1月 4.27%、3月 -8.05%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "chroma": {
     "ticker": "2360.TW",
-    "price": 1070.0,
-    "return_1w": 15.43,
-    "return_1m": -44.99,
-    "return_3m": -45.96,
-    "return_1y": 39.41,
-    "rsi": 39.7,
-    "ma_50": 1782.18,
-    "ma_200": 1891.33,
+    "price": 1175.0,
+    "return_1w": 26.75,
+    "return_1m": -33.05,
+    "return_3m": -40.95,
+    "return_1y": 58.84,
+    "rsi": 42.7,
+    "ma_50": 1764.08,
+    "ma_200": 1892.17,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
+      "RSI 中性回升區 (43)",
       "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -61.4,
-    "market_cap_usd": 13.77,
-    "view": "⚠ 下跌趨勢:1月 -44.99%、3月 -45.96%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -57.6,
+    "market_cap_usd": 15.12,
+    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "cisco": {
     "ticker": "CSCO",
@@ -1707,7 +1713,7 @@
     "market_cap_usd": 382.59,
     "view": "中性:1月 -12.01%、3月 -11.38%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cloudflare": {
     "ticker": "NET",
@@ -1732,7 +1738,7 @@
     "market_cap_usd": 95.75,
     "view": "中性:1月 -6.88%、3月 -1.02%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "coherent": {
     "ticker": "COHR",
@@ -1756,7 +1762,7 @@
     "market_cap_usd": 44.07,
     "view": "中性:1月 -6.59%、3月 -19.85%。RSI 57",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cohu": {
     "ticker": "COHU",
@@ -1784,7 +1790,7 @@
     "market_cap_usd": 1.85,
     "view": "⚠ 下跌趨勢:1月 -26.29%、3月 -18.4%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "constellation": {
     "ticker": "CEG",
@@ -1808,7 +1814,7 @@
     "market_cap_usd": 84.36,
     "view": "中性:1月 -7.6%、3月 -13.83%。RSI 46",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "corning": {
     "ticker": "GLW",
@@ -1833,7 +1839,7 @@
     "market_cap_usd": 90.52,
     "view": "⚠ 下跌趨勢:1月 -19.72%、3月 -29.17%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "credo": {
     "ticker": "CRDO",
@@ -1858,7 +1864,7 @@
     "market_cap_usd": 21.72,
     "view": "⚠ 下跌趨勢:1月 -33.46%、3月 -50.35%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "crispr_tx": {
     "ticker": "CRSP",
@@ -1883,35 +1889,36 @@
     "market_cap_usd": 4.1,
     "view": "⚠ 下跌趨勢:1月 -21.7%、3月 -26.59%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "croda": {
     "ticker": "CRDA.L",
-    "price": 3861.0,
-    "return_1w": 0.76,
-    "return_1m": 6.86,
-    "return_3m": 14.91,
-    "return_1y": 43.64,
-    "rsi": 66.9,
-    "ma_50": 3567.02,
-    "ma_200": 3148.01,
+    "price": 3814.0,
+    "return_1w": -1.78,
+    "return_1m": 4.67,
+    "return_3m": 13.78,
+    "return_1y": 42.52,
+    "rsi": 61.8,
+    "ma_50": 3579.12,
+    "ma_200": 3152.1,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "RSI 強勢區 (67)"
+      "RSI 強勢區 (62)"
     ],
     "bullish_score": 4,
-    "rapid_rise": true,
+    "rapid_rise": false,
     "early_signals": [
-      "接近 52週高點 (-1.3%)"
+      "接近 52週高點 (-2.5%)",
+      "長期上升通道整理"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -1.3,
-    "market_cap_usd": 704.77,
-    "view": "強勢上漲:1月 +6.86%、3月 +14.91%。距 52週高點 -1.3%,動能延續",
-    "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -2.5,
+    "market_cap_usd": 694.01,
+    "view": "穩健上升:1月 +4.67%、3月 +13.78%。RSI 62,可繼續持有",
+    "view_type": "steady",
+    "updated": "2026-11-30"
   },
   "crowdstrike": {
     "ticker": "CRWD",
@@ -1938,7 +1945,7 @@
     "market_cap_usd": 222.4,
     "view": "回檔整理:1週 -10.79%,價格仍在 200日均線之上。RSI 50,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cvs": {
     "ticker": "CVS",
@@ -1963,7 +1970,7 @@
     "market_cap_usd": 105.66,
     "view": "中性:1月 -8.16%、3月 -10.59%。RSI 47",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "cymer": {
     "ticker": "ASML",
@@ -1990,60 +1997,61 @@
     "market_cap_usd": 510.99,
     "view": "⚠ 下跌趨勢:1月 -20.27%、3月 -21.73%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "dai_nippon": {
     "ticker": "7912.T",
-    "price": 2535.0,
-    "return_1w": -3.52,
-    "return_1m": -11.33,
-    "return_3m": -19.21,
-    "return_1y": -3.33,
-    "rsi": 48.0,
-    "ma_50": 2827.3,
-    "ma_200": 2923.5,
+    "price": 2525.0,
+    "return_1w": 0.04,
+    "return_1m": -12.37,
+    "return_3m": -18.62,
+    "return_1y": 4.98,
+    "rsi": 36.8,
+    "ma_50": 2817.67,
+    "ma_200": 2922.33,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (48)"
+      "MACD 動能轉強"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -24.1,
-    "market_cap_usd": 6.78,
-    "view": "中性:1月 -11.33%、3月 -19.21%。RSI 48",
+    "dist_from_52w_high": -24.4,
+    "market_cap_usd": 6.75,
+    "view": "中性:1月 -12.37%、3月 -18.62%。RSI 37",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "daiichi_enhertu": {
     "ticker": "4568.T",
-    "price": 2872.0,
-    "return_1w": 3.96,
-    "return_1m": 10.7,
-    "return_3m": 2.3,
-    "return_1y": -15.46,
-    "rsi": 58.2,
-    "ma_50": 2779.45,
-    "ma_200": 2720.81,
+    "price": 2855.5,
+    "return_1w": 5.49,
+    "return_1m": 10.68,
+    "return_3m": 2.73,
+    "return_1y": -15.37,
+    "rsi": 50.7,
+    "ma_50": 2782.1,
+    "ma_200": 2720.95,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "1月強勢 +10.7%",
-      "RSI 強勢區 (58)"
+      "1月強勢 +10.68%",
+      "RSI 強勢區 (51)"
     ],
     "bullish_score": 5,
     "rapid_rise": true,
     "early_signals": [
+      "RSI 中性回升區 (51)",
       "MACD 黃金交叉 (剛轉多)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -24.3,
-    "market_cap_usd": 32.76,
-    "view": "強勢上漲:1月 +10.7%、3月 +2.3%。距 52週高點 -24.3%,動能延續",
+    "dist_from_52w_high": -24.7,
+    "market_cap_usd": 32.55,
+    "view": "強勢上漲:1月 +10.68%、3月 +2.73%。距 52週高點 -24.7%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "danaher": {
     "ticker": "DHR",
@@ -2073,7 +2081,7 @@
     "market_cap_usd": 160.91,
     "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "dario": {
     "ticker": "DRIO",
@@ -2098,7 +2106,7 @@
     "market_cap_usd": 0.02,
     "view": "⚠ 下跌趨勢:1月 -50.73%、3月 -75.18%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "datadog": {
     "ticker": "DDOG",
@@ -2125,33 +2133,33 @@
     "market_cap_usd": 55.51,
     "view": "⚠ 下跌趨勢:1月 -40.47%、3月 -30.06%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "delta": {
     "ticker": "2308.TW",
-    "price": 1125.0,
-    "return_1w": 25.0,
-    "return_1m": -23.99,
-    "return_3m": -35.71,
-    "return_1y": 23.46,
-    "rsi": 47.9,
-    "ma_50": 1505.0,
-    "ma_200": 1719.72,
+    "price": 1165.0,
+    "return_1w": 17.68,
+    "return_1m": -12.73,
+    "return_3m": -34.18,
+    "return_1y": 30.41,
+    "rsi": 42.7,
+    "ma_50": 1494.9,
+    "ma_200": 1719.31,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (48)",
+      "RSI 中性回升區 (43)",
       "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -56.3,
-    "market_cap_usd": 88.77,
-    "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
+    "dist_from_52w_high": -54.7,
+    "market_cap_usd": 91.94,
+    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "dexcom": {
     "ticker": "DXCM",
@@ -2180,7 +2188,7 @@
     "market_cap_usd": 31.76,
     "view": "強勢上漲:1月 +8.31%、3月 +-6.24%。距 52週高點 -8.0%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "docusign": {
     "ticker": "DOCU",
@@ -2212,7 +2220,7 @@
     "market_cap_usd": 15.08,
     "view": "突破前夕:MACD/量能轉強,RSI 59。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "doubleverify": {
     "ticker": "DV",
@@ -2244,7 +2252,7 @@
     "market_cap_usd": 2.13,
     "view": "強勢但偏高:1月 +0.67%、RSI 80 超買。技術面強但宜等回檔。3月 +1.79%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "dropbox": {
     "ticker": "DBX",
@@ -2275,7 +2283,7 @@
     "market_cap_usd": 5.28,
     "view": "突破前夕:MACD/量能轉強,RSI 63。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "dynatrace": {
     "ticker": "DT",
@@ -2303,7 +2311,7 @@
     "market_cap_usd": 13.77,
     "view": "⚠ 下跌趨勢:1月 -24.45%、3月 -11.59%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "eaton": {
     "ticker": "ETN",
@@ -2328,7 +2336,7 @@
     "market_cap_usd": 126.59,
     "view": "⚠ 下跌趨勢:1月 -16.79%、3月 -18.83%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "editas": {
     "ticker": "EDIT",
@@ -2353,7 +2361,7 @@
     "market_cap_usd": 0.28,
     "view": "⚠ 下跌趨勢:1月 -38.31%、3月 -42.41%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "edwards": {
     "ticker": "EW",
@@ -2382,7 +2390,7 @@
     "market_cap_usd": 61.1,
     "view": "強勢上漲:1月 +15.49%、3月 +17.5%。距 52週高點 -1.9%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "eight_x_eight": {
     "ticker": "EGHT",
@@ -2411,36 +2419,36 @@
     "market_cap_usd": 0.3,
     "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "eisai": {
     "ticker": "4523.T",
-    "price": 5602.0,
-    "return_1w": 5.54,
-    "return_1m": 9.8,
-    "return_3m": 17.71,
-    "return_1y": 25.8,
-    "rsi": 84.6,
-    "ma_50": 4979.5,
-    "ma_200": 4622.07,
+    "price": 5519.0,
+    "return_1w": 4.53,
+    "return_1m": 8.88,
+    "return_3m": 15.41,
+    "return_1y": 21.97,
+    "rsi": 74.6,
+    "ma_50": 4998.23,
+    "ma_200": 4628.41,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "RSI 超買 (85) — 注意回檔"
+      "RSI 超買 (75) — 注意回檔"
     ],
     "bullish_score": 3,
     "rapid_rise": true,
     "early_signals": [
       "MACD 動能轉強",
-      "接近 52週高點 (-1.5%)"
+      "接近 52週高點 (-3.0%)"
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -1.5,
-    "market_cap_usd": 9.91,
-    "view": "強勢但偏高:1月 +9.8%、RSI 85 超買。技術面強但宜等回檔。3月 +17.71%",
+    "dist_from_52w_high": -3.0,
+    "market_cap_usd": 9.76,
+    "view": "強勢但偏高:1月 +8.88%、RSI 75 超買。技術面強但宜等回檔。3月 +15.41%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "elastic": {
     "ticker": "ESTC",
@@ -2468,34 +2476,34 @@
     "market_cap_usd": 8.85,
     "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "eoptolink": {
     "ticker": "300502.SZ",
-    "price": 226.84,
-    "return_1w": 37.48,
-    "return_1m": -0.68,
-    "return_3m": -44.94,
-    "return_1y": 2.02,
-    "rsi": 64.8,
-    "ma_50": 282.76,
-    "ma_200": 380.42,
+    "price": 240.4,
+    "return_1w": 32.55,
+    "return_1m": 22.65,
+    "return_3m": -40.03,
+    "return_1y": 6.35,
+    "rsi": 66.0,
+    "ma_50": 279.11,
+    "ma_200": 380.22,
     "signals": [
-      "RSI 強勢區 (65)"
+      "1月強勢 +22.65%",
+      "RSI 強勢區 (66)"
     ],
-    "bullish_score": 1,
+    "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強",
-      "盤整後突破 (1週走強)"
+      "MACD 動能轉強"
     ],
-    "early_score": 2,
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -63.3,
-    "market_cap_usd": 47.55,
-    "view": "中性:1月 -0.68%、3月 -44.94%。RSI 65",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -61.2,
+    "market_cap_usd": 50.49,
+    "view": "強勢上漲:1月 +22.65%、3月 +-40.03%。距 52週高點 -61.2%,動能延續",
+    "view_type": "strong_uptrend",
+    "updated": "2026-11-30"
   },
   "equinix": {
     "ticker": "EQIX",
@@ -2519,35 +2527,35 @@
     "market_cap_usd": 97.49,
     "view": "區間整理:1月 -1.77%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "faraday": {
     "ticker": "3035.TW",
-    "price": 166.5,
-    "return_1w": 6.73,
-    "return_1m": -28.08,
-    "return_3m": -7.76,
-    "return_1y": -1.18,
-    "rsi": 48.1,
-    "ma_50": 191.45,
-    "ma_200": 181.46,
+    "price": 174.5,
+    "return_1w": 4.8,
+    "return_1m": -18.27,
+    "return_3m": -1.13,
+    "return_1y": 6.07,
+    "rsi": 50.0,
+    "ma_50": 191.54,
+    "ma_200": 181.48,
     "signals": [
-      "黃金交叉 (50日 > 200日)"
+      "黃金交叉 (50日 > 200日)",
+      "RSI 強勢區 (50)"
     ],
-    "bullish_score": 2,
+    "bullish_score": 3,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (48)",
-      "MACD 動能轉強",
-      "盤整後突破 (1週走強)"
+      "RSI 中性回升區 (50)",
+      "MACD 動能轉強"
     ],
-    "early_score": 3,
-    "early_signal": true,
-    "dist_from_52w_high": -32.0,
-    "market_cap_usd": 1.32,
-    "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
-    "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -28.8,
+    "market_cap_usd": 1.38,
+    "view": "⚠ 下跌趨勢:1月 -18.27%、3月 -1.13%。已破 200日均線",
+    "view_type": "downtrend",
+    "updated": "2026-11-30"
   },
   "figma": {
     "ticker": "FIG",
@@ -2573,7 +2581,7 @@
     "market_cap_usd": 8.07,
     "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "first_solar": {
     "ticker": "FSLR",
@@ -2597,7 +2605,7 @@
     "market_cap_usd": 16.1,
     "view": "⚠ 下跌趨勢:1月 -15.05%、3月 -26.75%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "five9": {
     "ticker": "FIVN",
@@ -2623,7 +2631,7 @@
     "market_cap_usd": 1.76,
     "view": "⚠ 下跌趨勢:1月 -37.34%、3月 -30.75%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "fluence": {
     "ticker": "FLNC",
@@ -2649,7 +2657,7 @@
     "market_cap_usd": 0.74,
     "view": "突破前夕:MACD/量能轉強,RSI 49。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "foghorn": {
     "ticker": "FHTX",
@@ -2677,7 +2685,7 @@
     "market_cap_usd": 0.14,
     "view": "強勢上漲:1月 +10.33%、3月 +-60.83%。距 52週高點 -69.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "fortinet": {
     "ticker": "FTNT",
@@ -2705,33 +2713,35 @@
     "market_cap_usd": 102.48,
     "view": "強勢但偏高:1月 +-19.88%、RSI 72 超買。技術面強但宜等回檔。3月 +-15.98%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "foxconn": {
     "ticker": "2317.TW",
-    "price": 219.0,
-    "return_1w": 4.29,
-    "return_1m": -11.69,
-    "return_3m": -11.16,
-    "return_1y": -4.44,
-    "rsi": 39.9,
-    "ma_50": 240.21,
-    "ma_200": 235.93,
+    "price": 227.5,
+    "return_1w": 10.44,
+    "return_1m": -7.33,
+    "return_3m": -9.72,
+    "return_1y": 1.86,
+    "rsi": 43.3,
+    "ma_50": 239.83,
+    "ma_200": 235.98,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強"
+      "RSI 中性回升區 (43)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -28.2,
-    "market_cap_usd": 93.63,
-    "view": "中性:1月 -11.69%、3月 -11.16%。RSI 40",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -25.4,
+    "market_cap_usd": 97.28,
+    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "garmin": {
     "ticker": "GRMN",
@@ -2761,7 +2771,7 @@
     "market_cap_usd": 55.39,
     "view": "強勢上漲:1月 +5.49%、3月 +1.19%。距 52週高點 -8.2%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ge_health": {
     "ticker": "GEHC",
@@ -2790,7 +2800,7 @@
     "market_cap_usd": 38.26,
     "view": "強勢上漲:1月 +11.61%、3月 +18.04%。距 52週高點 -5.5%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ge_vernova": {
     "ticker": "GEV",
@@ -2815,39 +2825,40 @@
     "market_cap_usd": 194.62,
     "view": "⚠ 下跌趨勢:1月 -16.25%、3月 -19.32%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "genmab": {
     "ticker": "GMAB.CO",
-    "price": 3910.0,
-    "return_1w": 12.71,
-    "return_1m": 3.22,
-    "return_3m": 82.11,
-    "return_1y": 95.3,
-    "rsi": 64.3,
-    "ma_50": 3009.54,
-    "ma_200": 2129.66,
+    "price": 3952.0,
+    "return_1w": 10.73,
+    "return_1m": 1.02,
+    "return_3m": 81.7,
+    "return_1y": 92.59,
+    "rsi": 72.2,
+    "ma_50": 3043.38,
+    "ma_200": 2140.01,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "3月動能 +82.11%",
-      "RSI 強勢區 (64)"
+      "3月動能 +81.7%",
+      "RSI 超買 (72) — 注意回檔",
+      "近期突破"
     ],
     "bullish_score": 5,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強",
-      "接近 52週高點 (-0.9%)",
+      "MACD 黃金交叉 (剛轉多)",
+      "接近 52週高點 (-0.4%)",
       "長期上升通道整理",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -0.9,
-    "market_cap_usd": 35.18,
-    "view": "突破前夕:MACD/量能轉強,RSI 64。早期介入機會",
-    "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -0.4,
+    "market_cap_usd": 35.44,
+    "view": "強勢但偏高:1月 +1.02%、RSI 72 超買。技術面強但宜等回檔。3月 +81.7%",
+    "view_type": "extended",
+    "updated": "2026-11-30"
   },
   "gilead_trodelvy": {
     "ticker": "GILD",
@@ -2877,7 +2888,7 @@
     "market_cap_usd": 219.54,
     "view": "強勢上漲:1月 +11.18%、3月 +22.18%。距 52週高點 -1.5%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ginkgo": {
     "ticker": "DNA",
@@ -2903,7 +2914,7 @@
     "market_cap_usd": 0.41,
     "view": "⚠ 趨勢轉弱:1週 -9.02% 跌破 200日均線。RSI 24。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "gitlab": {
     "ticker": "GTLB",
@@ -2929,7 +2940,7 @@
     "market_cap_usd": 7.54,
     "view": "⚠ 下跌趨勢:1月 -21.39%、3月 1.56%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "globalfoundries": {
     "ticker": "GFS",
@@ -2953,7 +2964,7 @@
     "market_cap_usd": 21.02,
     "view": "⚠ 下跌趨勢:1月 -18.22%、3月 -15.54%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "google": {
     "ticker": "GOOGL",
@@ -2978,7 +2989,7 @@
     "market_cap_usd": 1618.96,
     "view": "⚠ 下跌趨勢:1月 -15.37%、3月 -20.62%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "google_deepmind": {
     "ticker": "GOOGL",
@@ -3003,7 +3014,7 @@
     "market_cap_usd": 1618.96,
     "view": "⚠ 下跌趨勢:1月 -15.37%、3月 -20.62%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "google_jax": {
     "ticker": "GOOGL",
@@ -3028,7 +3039,7 @@
     "market_cap_usd": 1618.96,
     "view": "⚠ 下跌趨勢:1月 -15.37%、3月 -20.62%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "grail": {
     "ticker": "GRAL",
@@ -3055,7 +3066,7 @@
     "market_cap_usd": 4.76,
     "view": "⚠ 下跌趨勢:1月 -32.52%、3月 33.18%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "guardant": {
     "ticker": "GH",
@@ -3083,31 +3094,34 @@
     "market_cap_usd": 20.94,
     "view": "中性:1月 -14.54%、3月 -3.38%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "guc": {
     "ticker": "3443.TW",
-    "price": 5090.0,
-    "return_1w": -5.74,
-    "return_1m": -33.38,
-    "return_3m": -16.9,
-    "return_1y": 163.57,
-    "rsi": 38.7,
-    "ma_50": 7293.0,
-    "ma_200": 4888.33,
+    "price": 5595.0,
+    "return_1w": 9.28,
+    "return_1m": -26.72,
+    "return_3m": -5.49,
+    "return_1y": 200.56,
+    "rsi": 39.0,
+    "ma_50": 7284.2,
+    "ma_200": 4902.89,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
-    "early_signals": [],
-    "early_score": 0,
+    "early_signals": [
+      "MACD 動能轉強",
+      "盤整後突破 (1週走強)"
+    ],
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -41.8,
-    "market_cap_usd": 20.72,
-    "view": "⚠ 下跌趨勢:1月 -33.38%、3月 -16.9%。尚有 200日均線支撐",
+    "dist_from_52w_high": -36.1,
+    "market_cap_usd": 22.78,
+    "view": "⚠ 下跌趨勢:1月 -26.72%、3月 -5.49%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hims": {
     "ticker": "HIMS",
@@ -3131,61 +3145,67 @@
     "market_cap_usd": 3.37,
     "view": "⚠ 下跌趨勢:1月 -48.84%、3月 -47.99%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hitachi_hi_tech": {
     "ticker": "6501.T",
-    "price": 5168.0,
-    "return_1w": 3.4,
-    "return_1m": -7.96,
-    "return_3m": -1.29,
-    "return_1y": 2.85,
-    "rsi": 71.4,
-    "ma_50": 5307.04,
-    "ma_200": 5059.25,
+    "price": 5510.0,
+    "return_1w": 15.68,
+    "return_1m": -1.96,
+    "return_3m": 4.57,
+    "return_1y": 8.83,
+    "rsi": 74.5,
+    "ma_50": 5313.86,
+    "ma_200": 5060.66,
     "signals": [
       "黃金交叉 (50日 > 200日)",
-      "RSI 超買 (71) — 注意回檔"
+      "價格突破 50日均線",
+      "RSI 超買 (74) — 注意回檔"
     ],
-    "bullish_score": 2,
+    "bullish_score": 3,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強"
+      "MACD 動能轉強",
+      "接近 52週高點 (-7.9%)",
+      "長期上升通道整理",
+      "盤整後突破 (1週走強)",
+      "成交量爆量"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -13.6,
-    "market_cap_usd": 144.4,
-    "view": "強勢但偏高:1月 +-7.96%、RSI 71 超買。技術面強但宜等回檔。3月 +-1.29%",
+    "early_score": 5,
+    "early_signal": true,
+    "dist_from_52w_high": -7.9,
+    "market_cap_usd": 153.85,
+    "view": "強勢但偏高:1月 +-1.96%、RSI 74 超買。技術面強但宜等回檔。3月 +4.57%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hoya": {
     "ticker": "7741.T",
-    "price": 24325.0,
-    "return_1w": 3.2,
-    "return_1m": -7.76,
-    "return_3m": -1.62,
-    "return_1y": 1.9,
-    "rsi": 66.8,
-    "ma_50": 24276.35,
-    "ma_200": 25937.48,
+    "price": 24410.0,
+    "return_1w": 6.66,
+    "return_1m": -7.59,
+    "return_3m": -1.67,
+    "return_1y": 3.39,
+    "rsi": 62.2,
+    "ma_50": 24313.83,
+    "ma_200": 25932.13,
     "signals": [
       "價格突破 50日均線",
-      "RSI 強勢區 (67)"
+      "RSI 強勢區 (62)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 黃金交叉 (剛轉多)"
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -19.4,
-    "market_cap_usd": 50.71,
-    "view": "中性:1月 -7.76%、3月 -1.62%。RSI 67",
+    "dist_from_52w_high": -19.2,
+    "market_cap_usd": 50.85,
+    "view": "中性:1月 -7.59%、3月 -1.67%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hpe": {
     "ticker": "HPE",
@@ -3212,18 +3232,18 @@
     "market_cap_usd": 56.76,
     "view": "⚠ 下跌趨勢:1月 -29.12%、3月 -18.05%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hubbell": {
     "ticker": "HUBB",
-    "price": 434.01,
+    "price": 432.49,
     "return_1w": 3.65,
     "return_1m": -0.76,
     "return_3m": -5.29,
     "return_1y": 1.49,
     "rsi": 51.9,
-    "ma_50": 449.56,
-    "ma_200": 480.68,
+    "ma_50": 447.99,
+    "ma_200": 479.0,
     "signals": [
       "RSI 強勢區 (52)"
     ],
@@ -3236,10 +3256,10 @@
     "early_score": 2,
     "early_signal": false,
     "dist_from_52w_high": -22.8,
-    "market_cap_usd": 22.93,
+    "market_cap_usd": 22.85,
     "view": "區間整理:1月 -0.76%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "hubspot": {
     "ticker": "HUBS",
@@ -3267,64 +3287,64 @@
     "market_cap_usd": 10.62,
     "view": "突破前夕:MACD/量能轉強,RSI 53。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "iberdrola": {
     "ticker": "IBE.MC",
-    "price": 23.21,
-    "return_1w": 2.38,
-    "return_1m": 5.02,
-    "return_3m": 16.69,
-    "return_1y": 33.9,
-    "rsi": 54.6,
-    "ma_50": 21.86,
-    "ma_200": 20.4,
+    "price": 23.47,
+    "return_1w": 2.8,
+    "return_1m": 5.82,
+    "return_3m": 19.35,
+    "return_1y": 35.06,
+    "rsi": 58.1,
+    "ma_50": 21.92,
+    "ma_200": 20.42,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "RSI 強勢區 (55)"
+      "RSI 強勢區 (58)"
     ],
     "bullish_score": 4,
     "rapid_rise": true,
     "early_signals": [
-      "RSI 中性回升區 (55)",
       "MACD 動能轉強",
-      "接近 52週高點 (-2.1%)"
+      "接近 52週高點 (-1.0%)"
     ],
-    "early_score": 3,
-    "early_signal": true,
-    "dist_from_52w_high": -2.1,
-    "market_cap_usd": 169.91,
-    "view": "強勢上漲:1月 +5.02%、3月 +16.69%。距 52週高點 -2.1%,動能延續",
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -1.0,
+    "market_cap_usd": 170.71,
+    "view": "強勢上漲:1月 +5.82%、3月 +19.35%。距 52週高點 -1.0%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ibiden": {
     "ticker": "4062.T",
-    "price": 5120.0,
-    "return_1w": -2.66,
-    "return_1m": -42.81,
-    "return_3m": -45.47,
-    "return_1y": 64.75,
-    "rsi": 41.1,
-    "ma_50": 8691.61,
-    "ma_200": 7933.83,
+    "price": 5600.0,
+    "return_1w": 19.86,
+    "return_1m": -42.05,
+    "return_3m": -43.89,
+    "return_1y": 69.32,
+    "rsi": 47.2,
+    "ma_50": 8608.19,
+    "ma_200": 7942.56,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (41)",
-      "MACD 動能轉強"
+      "RSI 中性回升區 (47)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -62.7,
-    "market_cap_usd": 18.21,
-    "view": "⚠ 下跌趨勢:1月 -42.81%、3月 -45.47%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -59.2,
+    "market_cap_usd": 19.91,
+    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "illumina": {
     "ticker": "ILMN",
@@ -3351,56 +3371,58 @@
     "market_cap_usd": 31.11,
     "view": "⚠ 下跌趨勢:1月 -28.76%、3月 -4.57%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "infineon": {
     "ticker": "IFX.DE",
-    "price": 43.49,
-    "return_1w": -4.29,
-    "return_1m": -19.48,
-    "return_3m": -21.7,
-    "return_1y": 22.48,
-    "rsi": 39.6,
-    "ma_50": 52.91,
+    "price": 44.47,
+    "return_1w": -8.16,
+    "return_1m": -12.05,
+    "return_3m": -20.26,
+    "return_1y": 21.95,
+    "rsi": 40.9,
+    "ma_50": 52.64,
     "ma_200": 57.71,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
-    "early_signals": [],
-    "early_score": 0,
+    "early_signals": [
+      "RSI 中性回升區 (41)"
+    ],
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -51.0,
-    "market_cap_usd": 62.01,
-    "view": "⚠ 下跌趨勢:1月 -19.48%、3月 -21.7%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -49.9,
+    "market_cap_usd": 63.0,
+    "view": "中性:1月 -12.05%、3月 -20.26%。RSI 41",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
   },
   "innolight": {
     "ticker": "300308.SZ",
-    "price": 516.15,
-    "return_1w": 31.27,
-    "return_1m": -11.32,
-    "return_3m": -40.6,
-    "return_1y": 7.11,
-    "rsi": 57.8,
-    "ma_50": 635.39,
-    "ma_200": 823.58,
+    "price": 532.19,
+    "return_1w": 27.56,
+    "return_1m": -3.76,
+    "return_3m": -37.0,
+    "return_1y": 12.84,
+    "rsi": 57.5,
+    "ma_50": 627.54,
+    "ma_200": 823.18,
     "signals": [
       "RSI 強勢區 (58)"
     ],
     "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 黃金交叉 (剛轉多)",
+      "MACD 動能轉強",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -63.5,
-    "market_cap_usd": 86.51,
-    "view": "中性:1月 -11.32%、3月 -40.6%。RSI 58",
+    "dist_from_52w_high": -62.4,
+    "market_cap_usd": 89.37,
+    "view": "中性:1月 -3.76%、3月 -37.0%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "intel": {
     "ticker": "INTC",
@@ -3427,7 +3449,7 @@
     "market_cap_usd": 305.08,
     "view": "⚠ 下跌趨勢:1月 -39.91%、3月 -35.84%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "intellia": {
     "ticker": "NTLA",
@@ -3453,7 +3475,7 @@
     "market_cap_usd": 1.45,
     "view": "突破前夕:MACD/量能轉強,RSI 40。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "intuitive": {
     "ticker": "ISRG",
@@ -3483,32 +3505,32 @@
     "market_cap_usd": 151.97,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "inventec": {
     "ticker": "2356.TW",
-    "price": 41.9,
-    "return_1w": 6.75,
-    "return_1m": -31.76,
-    "return_3m": -37.28,
-    "return_1y": 3.99,
-    "rsi": 23.4,
-    "ma_50": 54.91,
-    "ma_200": 55.04,
+    "price": 42.4,
+    "return_1w": 9.42,
+    "return_1m": -28.74,
+    "return_3m": -35.37,
+    "return_1y": 7.16,
+    "rsi": 25.6,
+    "ma_50": 54.55,
+    "ma_200": 55.03,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強",
+      "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -51.2,
-    "market_cap_usd": 4.57,
-    "view": "⚠ 下跌趨勢:1月 -31.76%、3月 -37.28%。已破 200日均線",
+    "dist_from_52w_high": -50.6,
+    "market_cap_usd": 4.62,
+    "view": "⚠ 下跌趨勢:1月 -28.74%、3月 -35.37%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "iovance": {
     "ticker": "IOVA",
@@ -3534,7 +3556,7 @@
     "market_cap_usd": 3.23,
     "view": "⚠ 下跌趨勢:1月 -51.92%、3月 -11.11%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "irhythm": {
     "ticker": "IRTC",
@@ -3561,7 +3583,7 @@
     "market_cap_usd": 3.26,
     "view": "⚠ 下跌趨勢:1月 -20.17%、3月 -17.69%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "iridium": {
     "ticker": "IRDM",
@@ -3589,33 +3611,35 @@
     "market_cap_usd": 4.68,
     "view": "區間整理:1月 -3.96%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "jcet": {
     "ticker": "600584.SS",
-    "price": 52.58,
-    "return_1w": 4.74,
-    "return_1m": 1.37,
-    "return_3m": -28.7,
-    "return_1y": 42.06,
-    "rsi": 51.0,
-    "ma_50": 57.92,
-    "ma_200": 63.01,
+    "price": 57.84,
+    "return_1w": 14.97,
+    "return_1m": 18.04,
+    "return_3m": -21.84,
+    "return_1y": 55.89,
+    "rsi": 58.0,
+    "ma_50": 57.72,
+    "ma_200": 63.06,
     "signals": [
-      "RSI 強勢區 (51)"
+      "價格突破 50日均線",
+      "1月強勢 +18.04%",
+      "RSI 強勢區 (58)"
     ],
-    "bullish_score": 1,
-    "rapid_rise": false,
+    "bullish_score": 3,
+    "rapid_rise": true,
     "early_signals": [
-      "RSI 中性回升區 (51)"
+      "MACD 動能轉強"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -53.8,
-    "market_cap_usd": 14.14,
-    "view": "區間整理:1月 1.37%。等待方向訊號。在 50日均線下方需警戒",
-    "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -49.2,
+    "market_cap_usd": 15.59,
+    "view": "強勢上漲:1月 +18.04%、3月 +-21.84%。距 52週高點 -49.2%,動能延續",
+    "view_type": "strong_uptrend",
+    "updated": "2026-11-30"
   },
   "jnj_invokana": {
     "ticker": "JNJ",
@@ -3646,33 +3670,34 @@
     "market_cap_usd": 663.24,
     "view": "突破前夕:MACD/量能轉強,RSI 51。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "kaori": {
     "ticker": "8996.TW",
-    "price": 921.0,
-    "return_1w": -0.22,
-    "return_1m": -40.39,
-    "return_3m": -22.93,
-    "return_1y": 78.08,
-    "rsi": 33.5,
-    "ma_50": 1405.32,
-    "ma_200": 1168.56,
+    "price": 1010.0,
+    "return_1w": 17.72,
+    "return_1m": -29.62,
+    "return_3m": -22.9,
+    "return_1y": 116.98,
+    "rsi": 31.3,
+    "ma_50": 1401.12,
+    "ma_200": 1169.74,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強"
+      "MACD 動能轉強",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -48.8,
-    "market_cap_usd": 2.6,
-    "view": "⚠ 下跌趨勢:1月 -40.39%、3月 -22.93%。已破 200日均線",
+    "dist_from_52w_high": -43.9,
+    "market_cap_usd": 2.85,
+    "view": "⚠ 下跌趨勢:1月 -29.62%、3月 -22.9%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "kilopass": {
     "ticker": "SNPS",
@@ -3698,7 +3723,7 @@
     "market_cap_usd": 80.5,
     "view": "中性:1月 -12.83%、3月 -5.09%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "kla": {
     "ticker": "KLAC",
@@ -3724,7 +3749,7 @@
     "market_cap_usd": 183.54,
     "view": "中性:1月 -11.15%、3月 -19.63%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "klaviyo": {
     "ticker": "KVYO",
@@ -3753,7 +3778,7 @@
     "market_cap_usd": 3.34,
     "view": "強勢但偏高:1月 +15.28%、RSI 71 超買。技術面強但宜等回檔。3月 +17.57%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "kulicke_soffa": {
     "ticker": "KLIC",
@@ -3777,7 +3802,7 @@
     "market_cap_usd": 3.12,
     "view": "⚠ 下跌趨勢:1月 -25.0%、3月 -26.28%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "kymera": {
     "ticker": "KYMR",
@@ -3808,7 +3833,7 @@
     "market_cap_usd": 14.99,
     "view": "強勢但偏高:1月 +43.28%、RSI 74 超買。技術面強但宜等回檔。3月 +48.57%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "l3harris": {
     "ticker": "LHX",
@@ -3835,7 +3860,7 @@
     "market_cap_usd": 49.55,
     "view": "中性:1月 2.1%、3月 1.73%。RSI 55",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lam_research": {
     "ticker": "LRCX",
@@ -3859,7 +3884,7 @@
     "market_cap_usd": 241.14,
     "view": "⚠ 下跌趨勢:1月 -24.08%、3月 -36.11%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lantheus": {
     "ticker": "LNTH",
@@ -3888,7 +3913,7 @@
     "market_cap_usd": 6.67,
     "view": "強勢但偏高:1月 +2.09%、RSI 74 超買。技術面強但宜等回檔。3月 +1.41%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lattice": {
     "ticker": "LSCC",
@@ -3912,7 +3937,7 @@
     "market_cap_usd": 14.72,
     "view": "區間整理:1月 -0.53%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "legalzoom": {
     "ticker": "LZ",
@@ -3937,7 +3962,7 @@
     "market_cap_usd": 0.82,
     "view": "⚠ 下跌趨勢:1月 -27.38%、3月 -21.95%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "legend": {
     "ticker": "LEGN",
@@ -3962,7 +3987,7 @@
     "market_cap_usd": 3.52,
     "view": "⚠ 下跌趨勢:1月 -19.62%、3月 -8.9%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lifestance": {
     "ticker": "LFST",
@@ -3991,7 +4016,7 @@
     "market_cap_usd": 5.55,
     "view": "強勢上漲:1月 +9.11%、3月 +18.68%。距 52週高點 -6.7%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lilly_mech": {
     "ticker": "LLY",
@@ -4020,18 +4045,18 @@
     "market_cap_usd": 1240.26,
     "view": "強勢上漲:1月 +8.21%、3月 +18.68%。距 52週高點 -5.6%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lipoid_evo": {
     "ticker": "EVK.DE",
-    "price": 18.41,
-    "return_1w": 0.55,
-    "return_1m": -12.42,
-    "return_3m": -2.18,
-    "return_1y": 50.35,
-    "rsi": 29.7,
-    "ma_50": 20.38,
-    "ma_200": 17.27,
+    "price": 18.5,
+    "return_1w": 0.6,
+    "return_1m": -12.07,
+    "return_3m": -2.53,
+    "return_1y": 53.93,
+    "rsi": 31.3,
+    "ma_50": 20.41,
+    "ma_200": 17.29,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -4042,39 +4067,39 @@
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -18.3,
-    "market_cap_usd": 9.41,
-    "view": "中性:1月 -12.42%、3月 -2.18%。RSI 30",
+    "dist_from_52w_high": -17.9,
+    "market_cap_usd": 9.4,
+    "view": "中性:1月 -12.07%、3月 -2.53%。RSI 31",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "liteon": {
     "ticker": "2301.TW",
-    "price": 195.5,
-    "return_1w": 11.4,
-    "return_1m": -22.42,
-    "return_3m": -36.32,
-    "return_1y": 23.6,
-    "rsi": 42.7,
-    "ma_50": 249.76,
-    "ma_200": 217.39,
+    "price": 210.5,
+    "return_1w": 13.48,
+    "return_1m": -12.47,
+    "return_3m": -30.07,
+    "return_1y": 39.97,
+    "rsi": 42.3,
+    "ma_50": 248.49,
+    "ma_200": 217.63,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (43)",
+      "RSI 中性回升區 (42)",
       "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -40.4,
-    "market_cap_usd": 13.48,
-    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
+    "dist_from_52w_high": -35.8,
+    "market_cap_usd": 14.51,
+    "view": "突破前夕:MACD/量能轉強,RSI 42。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lockheed": {
     "ticker": "LMT",
@@ -4102,18 +4127,18 @@
     "market_cap_usd": 139.96,
     "view": "中性:1月 -3.79%、3月 8.12%。RSI 64",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lonza": {
     "ticker": "LONN.SW",
-    "price": 671.6,
-    "return_1w": 3.13,
-    "return_1m": 4.81,
-    "return_3m": 16.23,
-    "return_1y": 24.11,
-    "rsi": 60.1,
-    "ma_50": 620.76,
-    "ma_200": 549.05,
+    "price": 672.2,
+    "return_1w": 1.91,
+    "return_1m": 4.35,
+    "return_3m": 15.22,
+    "return_1y": 23.5,
+    "rsi": 59.5,
+    "ma_50": 623.23,
+    "ma_200": 549.8,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
@@ -4123,16 +4148,16 @@
     "rapid_rise": false,
     "early_signals": [
       "MACD 動能轉強",
-      "接近 52週高點 (-0.6%)",
+      "接近 52週高點 (-0.5%)",
       "長期上升通道整理"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -0.6,
-    "market_cap_usd": 56.13,
+    "dist_from_52w_high": -0.5,
+    "market_cap_usd": 55.94,
     "view": "突破前夕:MACD/量能轉強,RSI 60。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "lumentum": {
     "ticker": "LITE",
@@ -4157,18 +4182,18 @@
     "market_cap_usd": 46.62,
     "view": "⚠ 下跌趨勢:1月 -43.69%、3月 -42.5%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "macronix": {
     "ticker": "2337.TW",
-    "price": 65.4,
-    "return_1w": 11.04,
-    "return_1m": -34.6,
-    "return_3m": -47.89,
-    "return_1y": 68.77,
-    "rsi": 31.4,
-    "ma_50": 96.91,
-    "ma_200": 124.19,
+    "price": 70.1,
+    "return_1w": 13.25,
+    "return_1m": -26.52,
+    "return_3m": -45.02,
+    "return_1y": 86.19,
+    "rsi": 38.4,
+    "ma_50": 96.03,
+    "ma_200": 124.08,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
@@ -4178,11 +4203,11 @@
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -65.9,
-    "market_cap_usd": 3.93,
-    "view": "⚠ 下跌趨勢:1月 -34.6%、3月 -47.89%。已破 200日均線",
+    "dist_from_52w_high": -63.5,
+    "market_cap_usd": 4.22,
+    "view": "⚠ 下跌趨勢:1月 -26.52%、3月 -45.02%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "madrigal": {
     "ticker": "MDGL",
@@ -4209,7 +4234,7 @@
     "market_cap_usd": 9.96,
     "view": "中性:1月 0.01%、3月 -19.24%。RSI 61",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "magnite": {
     "ticker": "MGNI",
@@ -4238,7 +4263,7 @@
     "market_cap_usd": 3.88,
     "view": "中性:1月 24.39%、3月 14.26%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "marvell": {
     "ticker": "MRVL",
@@ -4265,7 +4290,7 @@
     "market_cap_usd": 123.24,
     "view": "⚠ 下跌趨勢:1月 -44.15%、3月 -35.11%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "mchp": {
     "ticker": "MCHP",
@@ -4292,35 +4317,37 @@
     "market_cap_usd": 32.78,
     "view": "⚠ 下跌趨勢:1月 -23.56%、3月 -16.54%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "mediatek": {
     "ticker": "2454.TW",
-    "price": 3680.0,
-    "return_1w": 9.85,
-    "return_1m": -9.02,
-    "return_3m": -6.72,
-    "return_1y": 206.81,
-    "rsi": 49.2,
-    "ma_50": 4240.9,
-    "ma_200": 3433.65,
+    "price": 3995.0,
+    "return_1w": 8.41,
+    "return_1m": 2.04,
+    "return_3m": 3.36,
+    "return_1y": 250.15,
+    "rsi": 52.6,
+    "ma_50": 4232.2,
+    "ma_200": 3444.78,
     "signals": [
-      "黃金交叉 (50日 > 200日)"
+      "黃金交叉 (50日 > 200日)",
+      "RSI 強勢區 (53)"
     ],
-    "bullish_score": 2,
+    "bullish_score": 3,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (49)",
-      "MACD 黃金交叉 (剛轉多)",
+      "RSI 中性回升區 (53)",
+      "MACD 動能轉強",
+      "長期上升通道整理",
       "盤整後突破 (1週走強)"
     ],
-    "early_score": 3,
+    "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -32.8,
-    "market_cap_usd": 178.55,
-    "view": "突破前夕:MACD/量能轉強,RSI 49。早期介入機會",
+    "dist_from_52w_high": -27.1,
+    "market_cap_usd": 193.85,
+    "view": "突破前夕:MACD/量能轉強,RSI 53。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "medtronic_hugo": {
     "ticker": "MDT",
@@ -4347,38 +4374,38 @@
     "market_cap_usd": 122.04,
     "view": "中性:1月 0.66%、3月 5.44%。RSI 27",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "merck_kgaa": {
     "ticker": "MRK.DE",
-    "price": 150.75,
-    "return_1w": 2.94,
-    "return_1m": 0.3,
-    "return_3m": 7.87,
-    "return_1y": 31.71,
-    "rsi": 53.5,
-    "ma_50": 143.86,
-    "ma_200": 131.29,
+    "price": 149.8,
+    "return_1w": 0.2,
+    "return_1m": -0.99,
+    "return_3m": 7.0,
+    "return_1y": 27.44,
+    "rsi": 51.0,
+    "ma_50": 144.2,
+    "ma_200": 131.41,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "RSI 強勢區 (54)"
+      "RSI 強勢區 (51)"
     ],
     "bullish_score": 4,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (54)",
+      "RSI 中性回升區 (51)",
       "MACD 動能轉強",
-      "接近 52週高點 (-3.5%)",
+      "接近 52週高點 (-4.1%)",
       "長期上升通道整理"
     ],
     "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -3.5,
-    "market_cap_usd": 21.38,
-    "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
+    "dist_from_52w_high": -4.1,
+    "market_cap_usd": 21.11,
+    "view": "突破前夕:MACD/量能轉強,RSI 51。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "merck_steglatro": {
     "ticker": "MRK",
@@ -4408,7 +4435,7 @@
     "market_cap_usd": 348.66,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "meta": {
     "ticker": "META",
@@ -4438,7 +4465,7 @@
     "market_cap_usd": 1392.8,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "meta_ai": {
     "ticker": "META",
@@ -4468,32 +4495,31 @@
     "market_cap_usd": 1392.8,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "mhi": {
     "ticker": "7011.T",
-    "price": 2743.0,
-    "return_1w": -4.72,
-    "return_1m": -22.23,
-    "return_3m": -30.39,
-    "return_1y": -33.86,
-    "rsi": 42.4,
-    "ma_50": 3445.11,
-    "ma_200": 4024.66,
+    "price": 2825.0,
+    "return_1w": 3.78,
+    "return_1m": -20.42,
+    "return_3m": -28.15,
+    "return_1y": -32.62,
+    "rsi": 38.6,
+    "ma_50": 3427.78,
+    "ma_200": 4016.41,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (42)",
-      "MACD 動能轉強"
+      "MACD 黃金交叉 (剛轉多)"
     ],
-    "early_score": 2,
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -47.0,
-    "market_cap_usd": 57.78,
-    "view": "⚠ 下跌趨勢:1月 -22.23%、3月 -30.39%。已破 200日均線",
+    "dist_from_52w_high": -45.4,
+    "market_cap_usd": 59.47,
+    "view": "⚠ 下跌趨勢:1月 -20.42%、3月 -28.15%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "micron": {
     "ticker": "MU",
@@ -4519,7 +4545,7 @@
     "market_cap_usd": 731.97,
     "view": "⚠ 下跌趨勢:1月 -34.2%、3月 -30.64%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "microsoft": {
     "ticker": "MSFT",
@@ -4545,7 +4571,7 @@
     "market_cap_usd": 3660.0,
     "view": "中性:1月 -7.01%、3月 -3.84%。RSI 32",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "moderna_mrna4157": {
     "ticker": "MRNA",
@@ -4574,7 +4600,7 @@
     "market_cap_usd": 91.28,
     "view": "中性:1月 6.76%、3月 65.69%。RSI 41",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "modine": {
     "ticker": "MOD",
@@ -4598,7 +4624,7 @@
     "market_cap_usd": 7.49,
     "view": "強勢但偏高:1月 +-1.87%、RSI 72 超買。技術面強但宜等回檔。3月 +-20.71%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "mongodb": {
     "ticker": "MDB",
@@ -4627,7 +4653,7 @@
     "market_cap_usd": 25.75,
     "view": "突破前夕:MACD/量能轉強,RSI 53。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "mps": {
     "ticker": "MPWR",
@@ -4653,18 +4679,18 @@
     "market_cap_usd": 61.72,
     "view": "區間整理:1月 4.44%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "munters": {
     "ticker": "MTRS.ST",
-    "price": 133.6,
-    "return_1w": 5.28,
-    "return_1m": -5.39,
-    "return_3m": -15.8,
-    "return_1y": -15.75,
-    "rsi": 50.8,
-    "ma_50": 132.72,
-    "ma_200": 166.61,
+    "price": 135.0,
+    "return_1w": -0.04,
+    "return_1m": -1.88,
+    "return_3m": -12.98,
+    "return_1y": -15.5,
+    "rsi": 51.3,
+    "ma_50": 132.79,
+    "ma_200": 166.35,
     "signals": [
       "價格突破 50日均線",
       "RSI 強勢區 (51)"
@@ -4672,16 +4698,15 @@
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (51)",
-      "盤整後突破 (1週走強)"
+      "RSI 中性回升區 (51)"
     ],
-    "early_score": 2,
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -36.7,
-    "market_cap_usd": 2.38,
-    "view": "中性:1月 -5.39%、3月 -15.8%。RSI 51",
+    "dist_from_52w_high": -36.1,
+    "market_cap_usd": 2.39,
+    "view": "中性:1月 -1.88%、3月 -12.98%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "myrg": {
     "ticker": "MYRG",
@@ -4707,18 +4732,18 @@
     "market_cap_usd": 4.23,
     "view": "區間整理:1月 -3.04%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nan_ya_pcb": {
     "ticker": "8046.TW",
-    "price": 713.0,
-    "return_1w": 13.35,
-    "return_1m": -42.96,
-    "return_3m": -39.58,
-    "return_1y": 162.2,
-    "rsi": 37.4,
-    "ma_50": 1129.48,
-    "ma_200": 930.53,
+    "price": 747.0,
+    "return_1w": 11.49,
+    "return_1m": -37.23,
+    "return_3m": -42.32,
+    "return_1y": 181.95,
+    "rsi": 34.5,
+    "ma_50": 1122.72,
+    "ma_200": 932.4,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -4726,15 +4751,16 @@
     "rapid_rise": false,
     "early_signals": [
       "MACD 動能轉強",
-      "盤整後突破 (1週走強)"
+      "盤整後突破 (1週走強)",
+      "成交量爆量"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -54.3,
-    "market_cap_usd": 14.0,
-    "view": "⚠ 下跌趨勢:1月 -42.96%、3月 -39.58%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -52.1,
+    "market_cap_usd": 14.66,
+    "view": "突破前夕:MACD/量能轉強,RSI 34。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "natera": {
     "ticker": "NTRA",
@@ -4761,7 +4787,7 @@
     "market_cap_usd": 43.82,
     "view": "⚠ 下跌趨勢:1月 -28.37%、3月 -6.81%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "neophotonics": {
     "ticker": "LITE",
@@ -4786,7 +4812,7 @@
     "market_cap_usd": 46.62,
     "view": "⚠ 下跌趨勢:1月 -43.69%、3月 -42.5%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nextera": {
     "ticker": "NEE",
@@ -4812,7 +4838,7 @@
     "market_cap_usd": 178.17,
     "view": "中性:1月 5.62%、3月 4.56%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "northrop": {
     "ticker": "NOC",
@@ -4839,7 +4865,7 @@
     "market_cap_usd": 79.76,
     "view": "強勢但偏高:1月 +1.57%、RSI 71 超買。技術面強但宜等回檔。3月 +3.38%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "novartis_olpa": {
     "ticker": "NVS",
@@ -4866,7 +4892,7 @@
     "market_cap_usd": 291.0,
     "view": "中性:1月 -1.28%、3月 0.18%。RSI 30",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "novo_mech": {
     "ticker": "NVO",
@@ -4894,7 +4920,7 @@
     "market_cap_usd": 137.0,
     "view": "強勢上漲:1月 +7.26%、3月 +-9.95%。距 52週高點 -32.8%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nurix": {
     "ticker": "NRIX",
@@ -4922,7 +4948,7 @@
     "market_cap_usd": 1.61,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nuscale": {
     "ticker": "SMR",
@@ -4946,7 +4972,7 @@
     "market_cap_usd": 1.43,
     "view": "⚠ 下跌趨勢:1月 -38.62%、3月 -62.54%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nvidia": {
     "ticker": "NVDA",
@@ -4970,7 +4996,7 @@
     "market_cap_usd": 3633.88,
     "view": "⚠ 下跌趨勢:1月 -30.13%、3月 -30.75%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nvidia_nemo": {
     "ticker": "NVDA",
@@ -4994,7 +5020,7 @@
     "market_cap_usd": 3633.88,
     "view": "⚠ 下跌趨勢:1月 -30.13%、3月 -30.75%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nvidia_triton": {
     "ticker": "NVDA",
@@ -5018,7 +5044,7 @@
     "market_cap_usd": 3633.88,
     "view": "⚠ 下跌趨勢:1月 -30.13%、3月 -30.75%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "nxp": {
     "ticker": "NXPI",
@@ -5045,7 +5071,7 @@
     "market_cap_usd": 63.82,
     "view": "穩健上升:1月 +0.6%、3月 +13.75%。RSI 52,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "oklo": {
     "ticker": "OKLO",
@@ -5069,7 +5095,7 @@
     "market_cap_usd": null,
     "view": "⚠ 下跌趨勢:1月 -23.12%、3月 -48.06%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "okta": {
     "ticker": "OKTA",
@@ -5097,7 +5123,7 @@
     "market_cap_usd": 34.67,
     "view": "中性:1月 -6.83%、3月 24.8%。RSI 69",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "omada": {
     "ticker": "OMDA",
@@ -5123,32 +5149,31 @@
     "market_cap_usd": 0.75,
     "view": "⚠ 下跌趨勢:1月 -36.13%、3月 -48.29%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "oneweb": {
     "ticker": "ETL.PA",
-    "price": 1.59,
-    "return_1w": 7.77,
-    "return_1m": -20.98,
-    "return_3m": -8.63,
-    "return_1y": -22.86,
-    "rsi": 35.1,
+    "price": 1.61,
+    "return_1w": 0.47,
+    "return_1m": -10.42,
+    "return_3m": -9.18,
+    "return_1y": -23.94,
+    "rsi": 38.0,
     "ma_50": 1.69,
     "ma_200": 2.23,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強",
-      "盤整後突破 (1週走強)"
+      "MACD 動能轉強"
     ],
-    "early_score": 2,
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -65.1,
-    "market_cap_usd": 2.05,
-    "view": "⚠ 下跌趨勢:1月 -20.98%、3月 -8.63%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -64.7,
+    "market_cap_usd": 2.07,
+    "view": "中性:1月 -10.42%、3月 -9.18%。RSI 38",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
   },
   "onto_innovation": {
     "ticker": "ONTO",
@@ -5174,7 +5199,7 @@
     "market_cap_usd": 8.76,
     "view": "⚠ 下跌趨勢:1月 -20.23%、3月 -34.11%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "oracle": {
     "ticker": "ORCL",
@@ -5198,7 +5223,7 @@
     "market_cap_usd": 324.76,
     "view": "⚠ 下跌趨勢:1月 -25.88%、3月 -28.72%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "palantir": {
     "ticker": "PLTR",
@@ -5226,7 +5251,7 @@
     "market_cap_usd": 396.11,
     "view": "中性:1月 -12.52%、3月 -7.58%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "palo_alto": {
     "ticker": "PANW",
@@ -5254,7 +5279,7 @@
     "market_cap_usd": 300.17,
     "view": "中性:1月 -7.03%、3月 -1.3%。RSI 68",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "pfizer_oral": {
     "ticker": "PFE",
@@ -5282,7 +5307,7 @@
     "market_cap_usd": 162.55,
     "view": "突破前夕:MACD/量能轉強,RSI 38。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "philips_health": {
     "ticker": "PHG",
@@ -5311,7 +5336,7 @@
     "market_cap_usd": 29.44,
     "view": "中性:1月 11.43%、3月 12.72%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "photronics": {
     "ticker": "PLAB",
@@ -5336,7 +5361,7 @@
     "market_cap_usd": 1.58,
     "view": "中性:1月 -8.83%、3月 -3.53%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "planet_labs": {
     "ticker": "PL",
@@ -5360,21 +5385,21 @@
     "market_cap_usd": 3.81,
     "view": "⚠ 下跌趨勢:1月 -21.84%、3月 -43.94%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "polypeptide": {
     "ticker": "PPGN.SW",
-    "price": 41.75,
-    "return_1w": 1.46,
-    "return_1m": -3.8,
-    "return_3m": -5.11,
-    "return_1y": 65.35,
-    "rsi": 67.5,
-    "ma_50": 42.79,
-    "ma_200": 38.84,
+    "price": 41.6,
+    "return_1w": -0.95,
+    "return_1m": -0.95,
+    "return_3m": -5.56,
+    "return_1y": 64.43,
+    "rsi": 64.6,
+    "ma_50": 42.74,
+    "ma_200": 38.92,
     "signals": [
       "黃金交叉 (50日 > 200日)",
-      "RSI 強勢區 (68)"
+      "RSI 強勢區 (65)"
     ],
     "bullish_score": 3,
     "rapid_rise": false,
@@ -5384,11 +5409,11 @@
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -16.7,
-    "market_cap_usd": 1.65,
-    "view": "區間整理:1月 -3.8%。等待方向訊號。在 50日均線下方需警戒",
+    "dist_from_52w_high": -17.0,
+    "market_cap_usd": 1.64,
+    "view": "區間整理:1月 -0.95%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "prime_med": {
     "ticker": "PRME",
@@ -5417,7 +5442,7 @@
     "market_cap_usd": 0.75,
     "view": "突破前夕:MACD/量能轉強,RSI 42。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "procore": {
     "ticker": "PCOR",
@@ -5447,7 +5472,7 @@
     "market_cap_usd": 11.47,
     "view": "強勢上漲:1月 +21.64%、3月 +18.46%。距 52週高點 -5.4%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "pubmatic": {
     "ticker": "PUBM",
@@ -5476,7 +5501,7 @@
     "market_cap_usd": 0.75,
     "view": "強勢上漲:1月 +18.55%、3月 +19.68%。距 52週高點 -7.2%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "qiagen": {
     "ticker": "QGEN",
@@ -5504,7 +5529,7 @@
     "market_cap_usd": 10.18,
     "view": "中性:1月 -2.03%、3月 14.38%。RSI 25",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "qualcomm": {
     "ticker": "QCOM",
@@ -5534,33 +5559,33 @@
     "market_cap_usd": 191.43,
     "view": "突破前夕:MACD/量能轉強,RSI 59。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "quanta": {
     "ticker": "2382.TW",
-    "price": 278.0,
-    "return_1w": 10.32,
-    "return_1m": -12.58,
-    "return_3m": -16.39,
-    "return_1y": 5.02,
-    "rsi": 42.8,
-    "ma_50": 310.64,
-    "ma_200": 313.83,
+    "price": 277.5,
+    "return_1w": 7.98,
+    "return_1m": -12.74,
+    "return_3m": -16.79,
+    "return_1y": 7.17,
+    "rsi": 41.7,
+    "ma_50": 309.53,
+    "ma_200": 313.86,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (43)",
+      "RSI 中性回升區 (42)",
       "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -33.8,
-    "market_cap_usd": 34.62,
-    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
+    "dist_from_52w_high": -33.9,
+    "market_cap_usd": 34.56,
+    "view": "突破前夕:MACD/量能轉強,RSI 42。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "rambus": {
     "ticker": "RMBS",
@@ -5584,7 +5609,7 @@
     "market_cap_usd": 7.86,
     "view": "⚠ 下跌趨勢:1月 -19.36%、3月 -14.4%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "recursion_rxrx": {
     "ticker": "RXRX",
@@ -5610,7 +5635,7 @@
     "market_cap_usd": 1.62,
     "view": "⚠ 下跌趨勢:1月 -37.7%、3月 -18.86%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "regeneron_muscle": {
     "ticker": "REGN",
@@ -5642,7 +5667,7 @@
     "market_cap_usd": 100.83,
     "view": "強勢但偏高:1月 +22.12%、RSI 72 超買。技術面強但宜等回檔。3月 +25.05%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "regenxbio": {
     "ticker": "RGNX",
@@ -5671,7 +5696,7 @@
     "market_cap_usd": 0.53,
     "view": "強勢上漲:1月 +10.36%、3月 +-17.29%。距 52週高點 -50.6%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "relay_tx": {
     "ticker": "RLAY",
@@ -5702,57 +5727,62 @@
     "market_cap_usd": 4.08,
     "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "renesas": {
     "ticker": "6723.T",
-    "price": 2600.5,
-    "return_1w": -0.29,
-    "return_1m": -9.85,
-    "return_3m": -24.14,
-    "return_1y": 36.16,
+    "price": 2684.5,
+    "return_1w": 10.7,
+    "return_1m": -13.4,
+    "return_3m": -21.09,
+    "return_1y": 42.8,
     "rsi": 53.8,
-    "ma_50": 3055.89,
-    "ma_200": 3386.79,
+    "ma_50": 3045.74,
+    "ma_200": 3387.95,
     "signals": [
       "RSI 強勢區 (54)"
     ],
     "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (54)"
+      "RSI 中性回升區 (54)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -50.8,
-    "market_cap_usd": 29.79,
-    "view": "中性:1月 -9.85%、3月 -24.14%。RSI 54",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -49.2,
+    "market_cap_usd": 30.73,
+    "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "resonac": {
     "ticker": "4004.T",
-    "price": 12670.0,
-    "return_1w": 4.32,
-    "return_1m": -1.9,
-    "return_3m": -19.68,
-    "return_1y": 111.85,
-    "rsi": 59.6,
-    "ma_50": 13925.84,
-    "ma_200": 14358.61,
+    "price": 13670.0,
+    "return_1w": 24.33,
+    "return_1m": 1.0,
+    "return_3m": -15.51,
+    "return_1y": 125.18,
+    "rsi": 61.5,
+    "ma_50": 13913.34,
+    "ma_200": 14383.17,
     "signals": [
-      "RSI 強勢區 (60)"
+      "RSI 強勢區 (62)"
     ],
     "bullish_score": 1,
     "rapid_rise": false,
-    "early_signals": [],
-    "early_score": 0,
+    "early_signals": [
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
+    ],
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -38.2,
-    "market_cap_usd": 15.07,
-    "view": "區間整理:1月 -1.9%。等待方向訊號。在 50日均線下方需警戒",
-    "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -33.3,
+    "market_cap_usd": 16.25,
+    "view": "中性:1月 1.0%、3月 -15.51%。RSI 62",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
   },
   "revolution": {
     "ticker": "RVMD",
@@ -5779,7 +5809,7 @@
     "market_cap_usd": 37.29,
     "view": "中性:1月 -7.81%、3月 -16.31%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ringcentral": {
     "ticker": "RNG",
@@ -5807,7 +5837,7 @@
     "market_cap_usd": 5.26,
     "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "roche_oral": {
     "ticker": "RHHBY",
@@ -5837,7 +5867,7 @@
     "market_cap_usd": 334.77,
     "view": "突破前夕:MACD/量能轉強,RSI 57。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "rocket_lab": {
     "ticker": "RKLB",
@@ -5861,7 +5891,7 @@
     "market_cap_usd": 30.45,
     "view": "中性:1月 -13.17%、3月 -20.98%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "roku": {
     "ticker": "ROKU",
@@ -5920,103 +5950,110 @@
     "market_cap_usd": 163.13,
     "view": "⚠ 下跌趨勢:1月 -18.13%、3月 -22.44%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "samsung": {
     "ticker": "005930.KS",
-    "price": 179100.0,
-    "return_1w": -2.18,
-    "return_1m": -22.8,
-    "return_3m": -30.32,
-    "return_1y": 90.33,
-    "rsi": 44.6,
-    "ma_50": 225062.96,
-    "ma_200": 238561.18,
+    "price": 191700.0,
+    "return_1w": 8.0,
+    "return_1m": -14.8,
+    "return_3m": -26.68,
+    "return_1y": 95.42,
+    "rsi": 46.6,
+    "ma_50": 224011.65,
+    "ma_200": 238699.06,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (45)"
+      "RSI 中性回升區 (47)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -51.3,
-    "market_cap_usd": 766.61,
-    "view": "⚠ 下跌趨勢:1月 -22.8%、3月 -30.32%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -47.9,
+    "market_cap_usd": 822.28,
+    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "samsung_bio": {
     "ticker": "207940.KS",
-    "price": 1351000.0,
-    "return_1w": -0.3,
-    "return_1m": -1.1,
-    "return_3m": -15.51,
-    "return_1y": -28.04,
-    "rsi": 30.9,
-    "ma_50": 1379292.23,
-    "ma_200": 1473003.06,
+    "price": 1340000.0,
+    "return_1w": 4.04,
+    "return_1m": -9.89,
+    "return_3m": -15.93,
+    "return_1y": -28.62,
+    "rsi": 33.4,
+    "ma_50": 1377852.23,
+    "ma_200": 1470958.06,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強"
+      "MACD 動能轉強",
+      "成交量爆量"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -32.0,
-    "market_cap_usd": 47.15,
-    "view": "中性:1月 -1.1%、3月 -15.51%。RSI 31",
+    "dist_from_52w_high": -32.6,
+    "market_cap_usd": 46.87,
+    "view": "中性:1月 -9.89%、3月 -15.93%。RSI 33",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "samsung_health": {
     "ticker": "005930.KS",
-    "price": 179100.0,
-    "return_1w": -2.18,
-    "return_1m": -22.8,
-    "return_3m": -30.32,
-    "return_1y": 90.33,
-    "rsi": 44.6,
-    "ma_50": 225062.96,
-    "ma_200": 238561.18,
+    "price": 191700.0,
+    "return_1w": 8.0,
+    "return_1m": -14.8,
+    "return_3m": -26.68,
+    "return_1y": 95.42,
+    "rsi": 46.6,
+    "ma_50": 224011.65,
+    "ma_200": 238699.06,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (45)"
+      "RSI 中性回升區 (47)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -51.3,
-    "market_cap_usd": 766.61,
-    "view": "⚠ 下跌趨勢:1月 -22.8%、3月 -30.32%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -47.9,
+    "market_cap_usd": 822.28,
+    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "samsung_lsi": {
     "ticker": "005930.KS",
-    "price": 179100.0,
-    "return_1w": -2.18,
-    "return_1m": -22.8,
-    "return_3m": -30.32,
-    "return_1y": 90.33,
-    "rsi": 44.6,
-    "ma_50": 225062.96,
-    "ma_200": 238561.18,
+    "price": 191700.0,
+    "return_1w": 8.0,
+    "return_1m": -14.8,
+    "return_3m": -26.68,
+    "return_1y": 95.42,
+    "rsi": 46.6,
+    "ma_50": 224011.65,
+    "ma_200": 238699.06,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (45)"
+      "RSI 中性回升區 (47)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -51.3,
-    "market_cap_usd": 766.61,
-    "view": "⚠ 下跌趨勢:1月 -22.8%、3月 -30.32%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 3,
+    "early_signal": true,
+    "dist_from_52w_high": -47.9,
+    "market_cap_usd": 822.28,
+    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "sanofi_glp1": {
     "ticker": "SNY",
@@ -6046,7 +6083,7 @@
     "market_cap_usd": 127.81,
     "view": "強勢但偏高:1月 +26.28%、RSI 74 超買。技術面強但宜等回檔。3月 +19.01%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "sap": {
     "ticker": "SAP",
@@ -6073,7 +6110,7 @@
     "market_cap_usd": 246.6,
     "view": "中性:1月 -9.83%、3月 -3.56%。RSI 33",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "sarepta": {
     "ticker": "SRPT",
@@ -6098,29 +6135,31 @@
     "market_cap_usd": 1.57,
     "view": "⚠ 下跌趨勢:1月 -22.83%、3月 -28.52%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "schneider": {
     "ticker": "SU.PA",
-    "price": 220.2,
-    "return_1w": -2.8,
-    "return_1m": -11.07,
-    "return_3m": -23.59,
-    "return_1y": -5.85,
-    "rsi": 38.8,
-    "ma_50": 252.94,
-    "ma_200": 266.32,
+    "price": 225.0,
+    "return_1w": -4.6,
+    "return_1m": -5.26,
+    "return_3m": -21.53,
+    "return_1y": -2.96,
+    "rsi": 42.3,
+    "ma_50": 251.54,
+    "ma_200": 266.16,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
-    "early_signals": [],
-    "early_score": 0,
+    "early_signals": [
+      "RSI 中性回升區 (42)"
+    ],
+    "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -29.5,
-    "market_cap_usd": 142.08,
-    "view": "中性:1月 -11.07%、3月 -23.59%。RSI 39",
+    "dist_from_52w_high": -28.0,
+    "market_cap_usd": 144.24,
+    "view": "中性:1月 -5.26%、3月 -21.53%。RSI 42",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "scholar_rock": {
     "ticker": "SRRK",
@@ -6148,7 +6187,7 @@
     "market_cap_usd": 6.53,
     "view": "強勢上漲:1月 +24.0%、3月 +-7.21%。距 52週高點 -13.2%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "schrodinger": {
     "ticker": "SDGR",
@@ -6172,7 +6211,7 @@
     "market_cap_usd": 1.61,
     "view": "⚠ 下跌趨勢:1月 -20.6%、3月 24.42%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "senseonics": {
     "ticker": "SENS",
@@ -6200,7 +6239,7 @@
     "market_cap_usd": 0.47,
     "view": "中性:1月 -5.25%、3月 -5.14%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "sentinelone": {
     "ticker": "S",
@@ -6231,7 +6270,7 @@
     "market_cap_usd": 8.65,
     "view": "突破前夕:MACD/量能轉強,RSI 64。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "servicenow": {
     "ticker": "NOW",
@@ -6257,33 +6296,35 @@
     "market_cap_usd": 96.32,
     "view": "⚠ 下跌趨勢:1月 -38.19%、3月 -35.87%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "shin_etsu": {
     "ticker": "4063.T",
-    "price": 5640.0,
-    "return_1w": 2.01,
-    "return_1m": -3.59,
-    "return_3m": -6.47,
-    "return_1y": 23.01,
-    "rsi": 61.4,
-    "ma_50": 5810.87,
-    "ma_200": 6339.99,
+    "price": 5960.0,
+    "return_1w": 13.81,
+    "return_1m": -0.73,
+    "return_3m": -0.41,
+    "return_1y": 30.29,
+    "rsi": 65.9,
+    "ma_50": 5815.7,
+    "ma_200": 6344.47,
     "signals": [
-      "RSI 強勢區 (61)"
+      "價格突破 50日均線",
+      "RSI 強勢區 (66)"
     ],
-    "bullish_score": 1,
+    "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 黃金交叉 (剛轉多)"
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -28.6,
-    "market_cap_usd": 64.2,
-    "view": "區間整理:1月 -3.59%。等待方向訊號。在 50日均線下方需警戒",
-    "view_type": "consolidation",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -24.6,
+    "market_cap_usd": 67.8,
+    "view": "中性:1月 -0.73%、3月 -0.41%。RSI 66",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
   },
   "shopify": {
     "ticker": "SHOP",
@@ -6311,18 +6352,18 @@
     "market_cap_usd": 172.91,
     "view": "突破前夕:MACD/量能轉強,RSI 44。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "siemens_eda": {
     "ticker": "SIE.DE",
-    "price": 252.6,
-    "return_1w": -0.81,
-    "return_1m": -7.73,
-    "return_3m": -9.09,
-    "return_1y": 13.49,
-    "rsi": 38.0,
-    "ma_50": 269.21,
-    "ma_200": 260.84,
+    "price": 254.65,
+    "return_1w": -3.96,
+    "return_1m": -4.14,
+    "return_3m": -6.99,
+    "return_1y": 13.69,
+    "rsi": 39.2,
+    "ma_50": 268.84,
+    "ma_200": 260.89,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -6331,46 +6372,48 @@
     "early_signals": [],
     "early_score": 0,
     "early_signal": false,
-    "dist_from_52w_high": -13.4,
-    "market_cap_usd": 211.81,
-    "view": "中性:1月 -7.73%、3月 -9.09%。RSI 38",
+    "dist_from_52w_high": -12.7,
+    "market_cap_usd": 212.15,
+    "view": "中性:1月 -4.14%、3月 -6.99%。RSI 39",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "siemens_energy": {
     "ticker": "ENR.DE",
-    "price": 119.18,
-    "return_1w": 0.73,
-    "return_1m": -12.55,
-    "return_3m": -15.52,
-    "return_1y": 3.14,
-    "rsi": 46.1,
-    "ma_50": 132.18,
-    "ma_200": 151.73,
-    "signals": [],
-    "bullish_score": 0,
+    "price": 122.02,
+    "return_1w": -3.51,
+    "return_1m": -3.86,
+    "return_3m": -14.22,
+    "return_1y": 7.44,
+    "rsi": 51.7,
+    "ma_50": 131.75,
+    "ma_200": 151.51,
+    "signals": [
+      "RSI 強勢區 (52)"
+    ],
+    "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (46)"
+      "RSI 中性回升區 (52)"
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -37.8,
-    "market_cap_usd": 111.26,
-    "view": "中性:1月 -12.55%、3月 -15.52%。RSI 46",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -36.3,
+    "market_cap_usd": 113.18,
+    "view": "區間整理:1月 -3.86%。等待方向訊號。在 50日均線下方需警戒",
+    "view_type": "consolidation",
+    "updated": "2026-11-30"
   },
   "siemens_health": {
     "ticker": "SHL.DE",
-    "price": 43.53,
-    "return_1w": 1.33,
-    "return_1m": 1.49,
-    "return_3m": 10.76,
-    "return_1y": 4.47,
-    "rsi": 53.9,
-    "ma_50": 41.3,
-    "ma_200": 38.03,
+    "price": 43.33,
+    "return_1w": 0.49,
+    "return_1m": 1.03,
+    "return_3m": 9.81,
+    "return_1y": 4.82,
+    "rsi": 54.1,
+    "ma_50": 41.41,
+    "ma_200": 38.04,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
@@ -6381,27 +6424,27 @@
     "early_signals": [
       "RSI 中性回升區 (54)",
       "MACD 動能轉強",
-      "接近 52週高點 (-5.7%)",
+      "接近 52週高點 (-6.1%)",
       "長期上升通道整理"
     ],
     "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -5.7,
-    "market_cap_usd": 53.45,
+    "dist_from_52w_high": -6.1,
+    "market_cap_usd": 52.87,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "siltronic": {
     "ticker": "WAF.DE",
-    "price": 50.1,
-    "return_1w": -1.76,
-    "return_1m": -20.48,
-    "return_3m": -33.73,
-    "return_1y": 2.08,
-    "rsi": 46.1,
-    "ma_50": 64.45,
-    "ma_200": 73.6,
+    "price": 51.25,
+    "return_1w": -6.22,
+    "return_1m": -12.02,
+    "return_3m": -33.83,
+    "return_1y": 2.71,
+    "rsi": 46.2,
+    "ma_50": 63.86,
+    "ma_200": 73.59,
     "signals": [],
     "bullish_score": 0,
     "rapid_rise": false,
@@ -6410,36 +6453,40 @@
     ],
     "early_score": 1,
     "early_signal": false,
-    "dist_from_52w_high": -54.0,
-    "market_cap_usd": 1.81,
-    "view": "⚠ 下跌趨勢:1月 -20.48%、3月 -33.73%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "dist_from_52w_high": -52.9,
+    "market_cap_usd": 1.84,
+    "view": "中性:1月 -12.02%、3月 -33.83%。RSI 46",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
   },
   "sk_hynix": {
     "ticker": "000660.KS",
-    "price": 1110000.0,
-    "return_1w": 1.66,
-    "return_1m": -25.85,
-    "return_3m": -32.95,
-    "return_1y": 101.93,
-    "rsi": 49.7,
-    "ma_50": 1392940.93,
-    "ma_200": 1505505.2,
-    "signals": [],
-    "bullish_score": 0,
+    "price": 1237000.0,
+    "return_1w": 16.22,
+    "return_1m": -11.08,
+    "return_3m": -27.1,
+    "return_1y": 121.48,
+    "rsi": 52.8,
+    "ma_50": 1384522.91,
+    "ma_200": 1507251.23,
+    "signals": [
+      "RSI 強勢區 (53)"
+    ],
+    "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (50)",
-      "MACD 黃金交叉 (剛轉多)"
+      "RSI 中性回升區 (53)",
+      "MACD 黃金交叉 (剛轉多)",
+      "盤整後突破 (1週走強)",
+      "成交量爆量"
     ],
-    "early_score": 2,
-    "early_signal": false,
-    "dist_from_52w_high": -62.1,
-    "market_cap_usd": 586.81,
-    "view": "⚠ 下跌趨勢:1月 -25.85%、3月 -32.95%。已破 200日均線",
-    "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "early_score": 4,
+    "early_signal": true,
+    "dist_from_52w_high": -57.8,
+    "market_cap_usd": 655.33,
+    "view": "突破前夕:MACD/量能轉強,RSI 53。早期介入機會",
+    "view_type": "breakout_setup",
+    "updated": "2026-11-30"
   },
   "smith_n": {
     "ticker": "SNN",
@@ -6466,7 +6513,7 @@
     "market_cap_usd": 13.02,
     "view": "穩健上升:1月 +3.29%、3月 +8.66%。RSI 49,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "snowflake": {
     "ticker": "SNOW",
@@ -6494,44 +6541,45 @@
     "market_cap_usd": 97.48,
     "view": "⚠ 下跌趨勢:1月 -18.72%、3月 -15.77%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "socionext": {
     "ticker": "6526.T",
-    "price": 1662.0,
-    "return_1w": -3.82,
-    "return_1m": -12.27,
-    "return_3m": -12.66,
-    "return_1y": -25.16,
+    "price": 1683.5,
+    "return_1w": 7.2,
+    "return_1m": -14.61,
+    "return_3m": -13.17,
+    "return_1y": -21.8,
     "rsi": 54.4,
-    "ma_50": 1879.73,
-    "ma_200": 2076.91,
+    "ma_50": 1877.14,
+    "ma_200": 2075.14,
     "signals": [
       "RSI 強勢區 (54)"
     ],
     "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (54)"
+      "RSI 中性回升區 (54)",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -47.4,
-    "market_cap_usd": 1.83,
-    "view": "中性:1月 -12.27%、3月 -12.66%。RSI 54",
+    "dist_from_52w_high": -46.8,
+    "market_cap_usd": 1.85,
+    "view": "中性:1月 -14.61%、3月 -13.17%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "spil": {
     "ticker": "3711.TW",
-    "price": 514.0,
-    "return_1w": 12.47,
-    "return_1m": -24.74,
-    "return_3m": -13.18,
-    "return_1y": 135.77,
-    "rsi": 44.6,
-    "ma_50": 633.42,
-    "ma_200": 542.97,
+    "price": 563.0,
+    "return_1w": 16.8,
+    "return_1m": -15.72,
+    "return_3m": -6.94,
+    "return_1y": 164.25,
+    "rsi": 45.2,
+    "ma_50": 632.84,
+    "ma_200": 544.24,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -6539,16 +6587,16 @@
     "rapid_rise": false,
     "early_signals": [
       "RSI 中性回升區 (45)",
-      "MACD 動能轉強",
+      "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -32.8,
-    "market_cap_usd": 68.94,
+    "dist_from_52w_high": -26.4,
+    "market_cap_usd": 75.52,
     "view": "突破前夕:MACD/量能轉強,RSI 45。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "spire": {
     "ticker": "SPIR",
@@ -6572,7 +6620,7 @@
     "market_cap_usd": 0.31,
     "view": "⚠ 下跌趨勢:1月 -19.17%、3月 -40.77%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "splunk_cisco": {
     "ticker": "CSCO",
@@ -6600,7 +6648,7 @@
     "market_cap_usd": 382.59,
     "view": "中性:1月 -12.01%、3月 -11.38%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "stem": {
     "ticker": "STEM",
@@ -6624,7 +6672,7 @@
     "market_cap_usd": 0.01,
     "view": "⚠ 下跌趨勢:1月 -72.03%、3月 -86.84%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "stryker_robot": {
     "ticker": "SYK",
@@ -6651,33 +6699,34 @@
     "market_cap_usd": 127.25,
     "view": "強勢上漲:1月 +9.96%、3月 +1.4%。距 52週高點 -13.4%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "sumco": {
     "ticker": "3436.T",
-    "price": 2054.0,
-    "return_1w": 0.93,
-    "return_1m": -14.04,
-    "return_3m": -40.46,
-    "return_1y": 58.98,
-    "rsi": 58.0,
-    "ma_50": 2600.69,
-    "ma_200": 2874.46,
+    "price": 2216.0,
+    "return_1w": 21.16,
+    "return_1m": -12.57,
+    "return_3m": -37.45,
+    "return_1y": 70.79,
+    "rsi": 61.5,
+    "ma_50": 2585.83,
+    "ma_200": 2877.71,
     "signals": [
-      "RSI 強勢區 (58)"
+      "RSI 強勢區 (62)"
     ],
     "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "MACD 動能轉強"
+      "MACD 動能轉強",
+      "盤整後突破 (1週走強)"
     ],
-    "early_score": 1,
+    "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -65.4,
-    "market_cap_usd": 4.5,
-    "view": "中性:1月 -14.04%、3月 -40.46%。RSI 58",
+    "dist_from_52w_high": -62.7,
+    "market_cap_usd": 4.86,
+    "view": "中性:1月 -12.57%、3月 -37.45%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "supermicro": {
     "ticker": "SMCI",
@@ -6703,7 +6752,7 @@
     "market_cap_usd": 15.61,
     "view": "⚠ 下跌趨勢:1月 -33.65%、3月 -35.92%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "synopsys": {
     "ticker": "SNPS",
@@ -6729,7 +6778,7 @@
     "market_cap_usd": 80.5,
     "view": "中性:1月 -12.83%、3月 -5.09%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tandem": {
     "ticker": "TNDM",
@@ -6757,7 +6806,7 @@
     "market_cap_usd": 1.34,
     "view": "中性:1月 -1.83%、3月 -9.85%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "te_connectivity": {
     "ticker": "TEL",
@@ -6786,7 +6835,7 @@
     "market_cap_usd": 62.62,
     "view": "中性:1月 -1.18%、3月 7.88%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "teladoc": {
     "ticker": "TDOC",
@@ -6812,7 +6861,7 @@
     "market_cap_usd": 1.46,
     "view": "中性:1月 16.28%、3月 23.08%。RSI 36",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "telix": {
     "ticker": "TLX",
@@ -6838,7 +6887,7 @@
     "market_cap_usd": 3.05,
     "view": "中性:1月 -3.02%、3月 -20.46%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tempus_lb": {
     "ticker": "TEM",
@@ -6864,7 +6913,7 @@
     "market_cap_usd": 9.91,
     "view": "⚠ 下跌趨勢:1月 -27.02%、3月 -12.7%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "teradata": {
     "ticker": "TDC",
@@ -6894,7 +6943,7 @@
     "market_cap_usd": 3.5,
     "view": "強勢但偏高:1月 +9.61%、RSI 81 超買。技術面強但宜等回檔。3月 +30.83%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "teradyne": {
     "ticker": "TER",
@@ -6921,7 +6970,7 @@
     "market_cap_usd": 34.81,
     "view": "⚠ 下跌趨勢:1月 -28.78%、3月 -37.13%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tesla": {
     "ticker": "TSLA",
@@ -6949,7 +6998,7 @@
     "market_cap_usd": 1581.09,
     "view": "中性:1月 -1.04%、3月 14.7%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "teva_ajovy": {
     "ticker": "TEVA",
@@ -6975,7 +7024,7 @@
     "market_cap_usd": 46.58,
     "view": "中性:1月 -0.08%、3月 9.6%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "texas_instruments": {
     "ticker": "TXN",
@@ -7002,7 +7051,7 @@
     "market_cap_usd": 257.68,
     "view": "中性:1月 -8.59%、3月 9.51%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "thermo_glp": {
     "ticker": "TMO",
@@ -7032,7 +7081,7 @@
     "market_cap_usd": 253.08,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ti": {
     "ticker": "TXN",
@@ -7059,7 +7108,7 @@
     "market_cap_usd": 257.68,
     "view": "中性:1月 -8.59%、3月 9.51%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "toast": {
     "ticker": "TOST",
@@ -7089,56 +7138,59 @@
     "market_cap_usd": 17.82,
     "view": "強勢上漲:1月 +8.55%、3月 +-1.37%。距 52週高點 -7.4%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tokyo_electron": {
     "ticker": "8035.T",
-    "price": 8220.0,
-    "return_1w": -8.05,
-    "return_1m": -12.46,
-    "return_3m": -24.92,
-    "return_1y": 31.22,
-    "rsi": 49.6,
-    "ma_50": 10094.9,
-    "ma_200": 10383.61,
-    "signals": [],
-    "bullish_score": 0,
-    "rapid_rise": false,
-    "early_signals": [
-      "RSI 中性回升區 (50)"
+    "price": 8723.0,
+    "return_1w": 4.98,
+    "return_1m": -11.04,
+    "return_3m": -20.7,
+    "return_1y": 33.18,
+    "rsi": 52.2,
+    "ma_50": 10065.04,
+    "ma_200": 10388.23,
+    "signals": [
+      "RSI 強勢區 (52)"
     ],
-    "early_score": 1,
-    "early_signal": false,
-    "dist_from_52w_high": -49.0,
-    "market_cap_usd": 116.64,
-    "view": "中性:1月 -12.46%、3月 -24.92%。RSI 50",
-    "view_type": "neutral",
-    "updated": "2026-11-29"
-  },
-  "toppan": {
-    "ticker": "7911.T",
-    "price": 1742.0,
-    "return_1w": -1.19,
-    "return_1m": -19.65,
-    "return_3m": -29.93,
-    "return_1y": -16.87,
-    "rsi": 40.5,
-    "ma_50": 2159.42,
-    "ma_200": 2332.82,
-    "signals": [],
-    "bullish_score": 0,
+    "bullish_score": 1,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (40)",
+      "RSI 中性回升區 (52)",
       "MACD 動能轉強"
     ],
     "early_score": 2,
     "early_signal": false,
-    "dist_from_52w_high": -40.5,
-    "market_cap_usd": 6.13,
-    "view": "⚠ 下跌趨勢:1月 -19.65%、3月 -29.93%。已破 200日均線",
+    "dist_from_52w_high": -45.9,
+    "market_cap_usd": 123.7,
+    "view": "中性:1月 -11.04%、3月 -20.7%。RSI 52",
+    "view_type": "neutral",
+    "updated": "2026-11-30"
+  },
+  "toppan": {
+    "ticker": "7911.T",
+    "price": 1796.0,
+    "return_1w": 5.8,
+    "return_1m": -18.82,
+    "return_3m": -26.94,
+    "return_1y": -13.7,
+    "rsi": 39.4,
+    "ma_50": 2148.38,
+    "ma_200": 2330.07,
+    "signals": [],
+    "bullish_score": 0,
+    "rapid_rise": false,
+    "early_signals": [
+      "MACD 動能轉強",
+      "盤整後突破 (1週走強)"
+    ],
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -38.6,
+    "market_cap_usd": 6.31,
+    "view": "⚠ 下跌趨勢:1月 -18.82%、3月 -26.94%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tower_semi": {
     "ticker": "TSEM",
@@ -7163,7 +7215,7 @@
     "market_cap_usd": 14.74,
     "view": "⚠ 下跌趨勢:1月 -32.88%、3月 -37.56%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "trade_desk": {
     "ticker": "TTD",
@@ -7189,7 +7241,7 @@
     "market_cap_usd": 6.2,
     "view": "強勢上漲:1月 +13.17%、3月 +6.41%。距 52週高點 -64.8%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "travere": {
     "ticker": "TVTX",
@@ -7217,35 +7269,36 @@
     "market_cap_usd": 5.18,
     "view": "強勢上漲:1月 +8.07%、3月 +-16.32%。距 52週高點 -20.0%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tsmc": {
     "ticker": "2330.TW",
-    "price": 2180.0,
-    "return_1w": 9.0,
-    "return_1m": -9.73,
-    "return_3m": -9.47,
-    "return_1y": 52.72,
-    "rsi": 47.1,
-    "ma_50": 2361.66,
-    "ma_200": 2231.62,
+    "price": 2280.0,
+    "return_1w": 12.32,
+    "return_1m": -3.8,
+    "return_3m": -5.12,
+    "return_1y": 64.27,
+    "rsi": 49.7,
+    "ma_50": 2359.7,
+    "ma_200": 2234.07,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (47)",
+      "RSI 中性回升區 (50)",
       "MACD 黃金交叉 (剛轉多)",
+      "長期上升通道整理",
       "盤整後突破 (1週走強)"
     ],
-    "early_score": 3,
+    "early_score": 4,
     "early_signal": true,
-    "dist_from_52w_high": -15.8,
-    "market_cap_usd": 1717.38,
-    "view": "突破前夕:MACD/量能轉強,RSI 47。早期介入機會",
+    "dist_from_52w_high": -12.0,
+    "market_cap_usd": 1796.32,
+    "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "twilio": {
     "ticker": "TWLO",
@@ -7272,7 +7325,7 @@
     "market_cap_usd": 28.72,
     "view": "⚠ 下跌趨勢:1月 -26.86%、3月 -21.94%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "tyler_tech": {
     "ticker": "TYL",
@@ -7302,48 +7355,48 @@
     "market_cap_usd": 16.8,
     "view": "強勢上漲:1月 +17.06%、3月 +11.78%。距 52週高點 -10.5%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "ucb_bimzelx": {
     "ticker": "UCB.BR",
-    "price": 289.5,
-    "return_1w": 3.54,
-    "return_1m": 3.39,
-    "return_3m": 32.49,
-    "return_1y": 21.44,
-    "rsi": 39.5,
-    "ma_50": 248.37,
-    "ma_200": 243.98,
+    "price": 304.8,
+    "return_1w": 7.44,
+    "return_1m": 8.32,
+    "return_3m": 38.23,
+    "return_1y": 23.93,
+    "rsi": 59.3,
+    "ma_50": 250.22,
+    "ma_200": 244.09,
     "signals": [
       "黃金交叉 (50日 > 200日)",
       "價格突破 50日均線",
-      "3月動能 +32.49%"
+      "3月動能 +38.23%",
+      "RSI 強勢區 (59)"
     ],
-    "bullish_score": 4,
-    "rapid_rise": false,
+    "bullish_score": 5,
+    "rapid_rise": true,
     "early_signals": [
       "MACD 動能轉強",
-      "接近 52週高點 (-3.9%)",
-      "長期上升通道整理"
+      "接近 52週高點 (-0.9%)"
     ],
-    "early_score": 3,
-    "early_signal": true,
-    "dist_from_52w_high": -3.9,
-    "market_cap_usd": 60.56,
-    "view": "突破前夕:MACD/量能轉強,RSI 40。早期介入機會",
-    "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -0.9,
+    "market_cap_usd": 63.35,
+    "view": "強勢上漲:1月 +8.32%、3月 +38.23%。距 52週高點 -0.9%,動能延續",
+    "view_type": "strong_uptrend",
+    "updated": "2026-11-30"
   },
   "umc": {
     "ticker": "2303.TW",
-    "price": 87.5,
-    "return_1w": 8.97,
-    "return_1m": -24.24,
-    "return_3m": -29.15,
-    "return_1y": 102.96,
-    "rsi": 42.6,
-    "ma_50": 123.27,
-    "ma_200": 109.41,
+    "price": 91.6,
+    "return_1w": 3.74,
+    "return_1m": -17.85,
+    "return_3m": -22.7,
+    "return_1y": 110.79,
+    "rsi": 42.9,
+    "ma_50": 122.33,
+    "ma_200": 109.53,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -7351,27 +7404,26 @@
     "rapid_rise": false,
     "early_signals": [
       "RSI 中性回升區 (43)",
-      "MACD 黃金交叉 (剛轉多)",
-      "盤整後突破 (1週走強)"
+      "MACD 黃金交叉 (剛轉多)"
     ],
-    "early_score": 3,
-    "early_signal": true,
-    "dist_from_52w_high": -52.0,
-    "market_cap_usd": 33.33,
-    "view": "突破前夕:MACD/量能轉強,RSI 43。早期介入機會",
-    "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "early_score": 2,
+    "early_signal": false,
+    "dist_from_52w_high": -49.8,
+    "market_cap_usd": 34.9,
+    "view": "⚠ 下跌趨勢:1月 -17.85%、3月 -22.7%。已破 200日均線",
+    "view_type": "downtrend",
+    "updated": "2026-11-30"
   },
   "unimicron": {
     "ticker": "3037.TW",
-    "price": 646.0,
-    "return_1w": 20.3,
-    "return_1m": -37.88,
-    "return_3m": -44.31,
-    "return_1y": 286.46,
-    "rsi": 41.4,
-    "ma_50": 966.62,
-    "ma_200": 834.6,
+    "price": 710.0,
+    "return_1w": 27.24,
+    "return_1m": -28.21,
+    "return_3m": -39.83,
+    "return_1y": 318.5,
+    "rsi": 40.8,
+    "ma_50": 961.8,
+    "ma_200": 836.44,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -7384,11 +7436,11 @@
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -54.5,
-    "market_cap_usd": 32.24,
+    "dist_from_52w_high": -50.0,
+    "market_cap_usd": 35.44,
     "view": "突破前夕:MACD/量能轉強,RSI 41。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "veeva": {
     "ticker": "VEEV",
@@ -7414,7 +7466,7 @@
     "market_cap_usd": 43.97,
     "view": "中性:1月 -14.54%、3月 -1.84%。RSI 23",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "veracyte": {
     "ticker": "VCYT",
@@ -7440,7 +7492,7 @@
     "market_cap_usd": 2.09,
     "view": "⚠ 下跌趨勢:1月 -48.26%、3月 -39.94%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "vertex_ckd": {
     "ticker": "VRTX",
@@ -7470,7 +7522,7 @@
     "market_cap_usd": 135.49,
     "view": "突破前夕:MACD/量能轉強,RSI 45。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "vertiv": {
     "ticker": "VRT",
@@ -7494,7 +7546,7 @@
     "market_cap_usd": 68.81,
     "view": "⚠ 下跌趨勢:1月 -26.4%、3月 -30.43%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "veru": {
     "ticker": "VERU",
@@ -7518,7 +7570,7 @@
     "market_cap_usd": 0.04,
     "view": "中性:1月 -7.49%、3月 -20.15%。RSI 49",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "vicor": {
     "ticker": "VICR",
@@ -7543,7 +7595,7 @@
     "market_cap_usd": 4.52,
     "view": "⚠ 下跌趨勢:1月 -39.46%、3月 -30.14%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "vistra": {
     "ticker": "VST",
@@ -7568,7 +7620,7 @@
     "market_cap_usd": 41.17,
     "view": "中性:1月 -14.06%、3月 -10.39%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "weightwatchers": {
     "ticker": "WW",
@@ -7592,35 +7644,35 @@
     "market_cap_usd": 0.08,
     "view": "⚠ 下跌趨勢:1月 -42.74%、3月 -49.14%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "wistron": {
     "ticker": "3231.TW",
-    "price": 162.0,
-    "return_1w": 10.2,
-    "return_1m": -14.06,
-    "return_3m": -10.99,
-    "return_1y": 21.7,
-    "rsi": 46.5,
-    "ma_50": 177.67,
-    "ma_200": 156.47,
+    "price": 167.0,
+    "return_1w": 12.46,
+    "return_1m": -8.99,
+    "return_3m": -6.96,
+    "return_1y": 26.37,
+    "rsi": 47.9,
+    "ma_50": 177.36,
+    "ma_200": 156.66,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
     "bullish_score": 2,
     "rapid_rise": false,
     "early_signals": [
-      "RSI 中性回升區 (46)",
+      "RSI 中性回升區 (48)",
       "MACD 黃金交叉 (剛轉多)",
       "盤整後突破 (1週走強)"
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -21.4,
-    "market_cap_usd": 16.88,
-    "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
+    "dist_from_52w_high": -18.9,
+    "market_cap_usd": 17.4,
+    "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "workday": {
     "ticker": "WDAY",
@@ -7646,18 +7698,18 @@
     "market_cap_usd": 35.66,
     "view": "中性:1月 -10.98%、3月 -11.13%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "wuxi_bio": {
     "ticker": "2269.HK",
-    "price": 44.02,
-    "return_1w": 7.47,
-    "return_1m": -2.31,
-    "return_3m": -13.09,
-    "return_1y": 44.04,
-    "rsi": 35.7,
-    "ma_50": 48.7,
-    "ma_200": 40.66,
+    "price": 45.18,
+    "return_1w": 5.46,
+    "return_1m": 1.57,
+    "return_3m": -7.49,
+    "return_1y": 42.08,
+    "rsi": 37.4,
+    "ma_50": 48.61,
+    "ma_200": 40.7,
     "signals": [
       "黃金交叉 (50日 > 200日)"
     ],
@@ -7670,11 +7722,11 @@
     ],
     "early_score": 3,
     "early_signal": true,
-    "dist_from_52w_high": -24.1,
-    "market_cap_usd": 23.14,
-    "view": "突破前夕:MACD/量能轉強,RSI 36。早期介入機會",
+    "dist_from_52w_high": -22.1,
+    "market_cap_usd": 23.75,
+    "view": "突破前夕:MACD/量能轉強,RSI 37。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "zimmer_rosa": {
     "ticker": "ZBH",
@@ -7704,7 +7756,7 @@
     "market_cap_usd": 21.06,
     "view": "強勢上漲:1月 +14.57%、3月 +9.72%。距 52週高點 -1.9%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "zoom": {
     "ticker": "ZM",
@@ -7732,7 +7784,7 @@
     "market_cap_usd": 23.54,
     "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "zscaler": {
     "ticker": "ZS",
@@ -7762,6 +7814,6 @@
     "market_cap_usd": 39.05,
     "view": "強勢但偏高:1月 +-6.38%、RSI 72 超買。技術面強但宜等回檔。3月 +30.0%",
     "view_type": "extended",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   }
 }
