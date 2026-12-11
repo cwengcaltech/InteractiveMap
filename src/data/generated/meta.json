@@ -1,12 +1,12 @@
 {
-  "prices_updated": "2026-12-10",
+  "prices_updated": "2026-12-11",
   "financials_updated": "2026-12-01",
   "stats": {
     "total": 289,
-    "rapid_rise": 49,
-    "early_signal": 37,
-    "pullback": 9,
-    "broken_trend": 35,
+    "rapid_rise": 34,
+    "early_signal": 22,
+    "pullback": 17,
+    "broken_trend": 81,
     "stale": 2,
     "unavailable": 45
   }
