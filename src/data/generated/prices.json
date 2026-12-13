@@ -21,7 +21,7 @@
     "market_cap_usd": 142.15,
     "view": "中性:1月 -6.86%、3月 -15.06%。RSI 55",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "abbott_libre": {
     "ticker": "ABT",
@@ -50,7 +50,7 @@
     "market_cap_usd": 180.3,
     "view": "突破前夕:MACD/量能轉強,RSI 52。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "abbvie": {
     "ticker": "ABBV",
@@ -80,7 +80,7 @@
     "market_cap_usd": 513.99,
     "view": "突破前夕:MACD/量能轉強,RSI 56。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "absci": {
     "ticker": "ABSI",
@@ -109,7 +109,7 @@
     "market_cap_usd": 1.82,
     "view": "強勢但偏高:1月 +4.05%、RSI 74 超買。技術面強但宜等回檔。3月 +30.16%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "adobe": {
     "ticker": "ADBE",
@@ -133,7 +133,7 @@
     "market_cap_usd": 80.91,
     "view": "中性:1月 -12.5%、3月 -21.73%。RSI 42",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "adobe_acrobat": {
     "ticker": "ADBE",
@@ -157,7 +157,7 @@
     "market_cap_usd": null,
     "view": "中性:1月 -12.5%、3月 -21.73%。RSI 42",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "advantest": {
     "ticker": "6857.T",
@@ -184,7 +184,7 @@
     "market_cap_usd": 113.97,
     "view": "⚠ 下跌趨勢:1月 -18.89%、3月 -25.94%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ajinomoto": {
     "ticker": "2802.T",
@@ -208,7 +208,7 @@
     "market_cap_usd": 24.43,
     "view": "區間整理:1月 -2.58%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "akeso": {
     "ticker": "9926.HK",
@@ -233,7 +233,7 @@
     "market_cap_usd": 10.43,
     "view": "強勢但偏高:1月 +1.34%、RSI 81 超買。技術面強但宜等回檔。3月 +-3.88%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "alchip": {
     "ticker": "3661.TW",
@@ -260,7 +260,7 @@
     "market_cap_usd": 9.84,
     "view": "⚠ 趨勢轉弱:1週 -10.78% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "altimmune_mech": {
     "ticker": "ALT",
@@ -286,7 +286,7 @@
     "market_cap_usd": 0.27,
     "view": "⚠ 趨勢轉弱:1週 -18.13% 跌破 200日均線。RSI 53。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amazon": {
     "ticker": "AMZN",
@@ -314,7 +314,7 @@
     "market_cap_usd": 2729.13,
     "view": "中性:1月 -5.18%、3月 -0.45%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amd": {
     "ticker": "AMD",
@@ -340,7 +340,7 @@
     "market_cap_usd": 695.59,
     "view": "⚠ 下跌趨勢:1月 -23.99%、3月 -14.82%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amgen_mech": {
     "ticker": "AMGN",
@@ -369,7 +369,7 @@
     "market_cap_usd": 255.48,
     "view": "穩健上升:1月 +1.48%、3月 +24.52%。RSI 68,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amkor": {
     "ticker": "AMKR",
@@ -395,7 +395,7 @@
     "market_cap_usd": 7.57,
     "view": "⚠ 下跌趨勢:1月 -19.6%、3月 -34.99%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amphenol": {
     "ticker": "APH",
@@ -420,7 +420,7 @@
     "market_cap_usd": 184.06,
     "view": "中性:1月 -6.01%、3月 -4.96%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "amwell": {
     "ticker": "AMWL",
@@ -447,7 +447,7 @@
     "market_cap_usd": 0.16,
     "view": "中性:1月 -13.97%、3月 -23.65%。RSI 47",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "analog_devices": {
     "ticker": "ADI",
@@ -473,7 +473,7 @@
     "market_cap_usd": 163.44,
     "view": "⚠ 下跌趨勢:1月 -16.97%、3月 -5.91%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "andes": {
     "ticker": "6533.TW",
@@ -500,7 +500,7 @@
     "market_cap_usd": 0.36,
     "view": "⚠ 趨勢轉弱:1週 -16.9% 跌破 200日均線。RSI 51。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ansys": {
     "ticker": "SNPS",
@@ -528,7 +528,7 @@
     "market_cap_usd": 83.36,
     "view": "中性:1月 -5.87%、3月 14.04%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "apple": {
     "ticker": "AAPL",
@@ -556,7 +556,7 @@
     "market_cap_usd": 4921.32,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "apple_health": {
     "ticker": "AAPL",
@@ -584,7 +584,7 @@
     "market_cap_usd": 4921.32,
     "view": "突破前夕:MACD/量能轉強,RSI 46。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "applied_materials": {
     "ticker": "AMAT",
@@ -610,7 +610,7 @@
     "market_cap_usd": 245.91,
     "view": "⚠ 下跌趨勢:1月 -21.45%、3月 -26.84%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "applovin": {
     "ticker": "APP",
@@ -639,7 +639,7 @@
     "market_cap_usd": 135.12,
     "view": "強勢但偏高:1月 +10.81%、RSI 77 超買。技術面強但宜等回檔。3月 +34.19%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "arista": {
     "ticker": "ANET",
@@ -667,7 +667,7 @@
     "market_cap_usd": 239.49,
     "view": "中性:1月 -3.62%、3月 0.93%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "arm": {
     "ticker": "ARM",
@@ -693,7 +693,7 @@
     "market_cap_usd": 167.94,
     "view": "⚠ 下跌趨勢:1月 -22.82%、3月 -34.33%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "arvinas": {
     "ticker": "ARVN",
@@ -718,7 +718,7 @@
     "market_cap_usd": 0.49,
     "view": "淺幅回檔:1週 -8.95% 但仍在 50日均線之上,趨勢未破。RSI 60",
     "view_type": "shallow_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ase": {
     "ticker": "3711.TW",
@@ -745,7 +745,7 @@
     "market_cap_usd": 65.49,
     "view": "⚠ 趨勢轉弱:1週 -15.37% 跌破 200日均線。RSI 51。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "asia_vital": {
     "ticker": "3017.TW",
@@ -771,7 +771,7 @@
     "market_cap_usd": 27.28,
     "view": "⚠ 趨勢轉弱:1週 -19.96% 跌破 200日均線。RSI 48。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "asm_international": {
     "ticker": "ASM.AS",
@@ -793,7 +793,7 @@
     "market_cap_usd": 32.37,
     "view": "中性:1月 -14.89%、3月 -17.81%。RSI 35",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "asml": {
     "ticker": "ASML",
@@ -819,7 +819,7 @@
     "market_cap_usd": 506.1,
     "view": "中性:1月 -14.42%、3月 -16.53%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "asmpt": {
     "ticker": "0522.HK",
@@ -845,7 +845,7 @@
     "market_cap_usd": 4.57,
     "view": "⚠ 下跌趨勢:1月 -15.76%、3月 -47.31%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "astera_labs": {
     "ticker": "ALAB",
@@ -871,7 +871,7 @@
     "market_cap_usd": 32.7,
     "view": "⚠ 下跌趨勢:1月 -18.99%、3月 -27.22%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "astrazeneca_glp1": {
     "ticker": "AZN",
@@ -896,7 +896,7 @@
     "market_cap_usd": 286.44,
     "view": "中性:1月 -0.43%、3月 12.77%。RSI 69",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "asts": {
     "ticker": "ASTS",
@@ -922,7 +922,7 @@
     "market_cap_usd": 7.44,
     "view": "⚠ 趨勢轉弱:1週 -14.42% 跌破 200日均線。RSI 52。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "atlassian": {
     "ticker": "TEAM",
@@ -946,7 +946,7 @@
     "market_cap_usd": 19.28,
     "view": "⚠ 趨勢轉弱:1週 -10.42% 跌破 200日均線。RSI 38。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "autodesk": {
     "ticker": "ADSK",
@@ -970,7 +970,7 @@
     "market_cap_usd": 47.72,
     "view": "中性:1月 -11.76%、3月 0.22%。RSI 40",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "autolus": {
     "ticker": "AUTL",
@@ -994,7 +994,7 @@
     "market_cap_usd": 0.22,
     "view": "⚠ 趨勢轉弱:1週 -16.31% 跌破 200日均線。RSI 43。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bachem": {
     "ticker": "BANB.SW",
@@ -1020,7 +1020,7 @@
     "market_cap_usd": 5.35,
     "view": "⚠ 下跌趨勢:1月 -23.57%、3月 -20.57%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bae_systems": {
     "ticker": "BAESY",
@@ -1047,7 +1047,7 @@
     "market_cap_usd": 80.14,
     "view": "強勢但偏高:1月 +7.56%、RSI 90 超買。技術面強但宜等回檔。3月 +5.78%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bayer_kerendia": {
     "ticker": "BAYN.DE",
@@ -1077,7 +1077,7 @@
     "market_cap_usd": 56.42,
     "view": "突破前夕:MACD/量能轉強,RSI 52。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "beam": {
     "ticker": "BEAM",
@@ -1102,7 +1102,7 @@
     "market_cap_usd": 2.89,
     "view": "強勢但偏高:1月 +8.25%、RSI 75 超買。技術面強但宜等回檔。3月 +15.84%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "besi": {
     "ticker": "BESI.AS",
@@ -1124,7 +1124,7 @@
     "market_cap_usd": 11.59,
     "view": "中性:1月 -13.82%、3月 -22.77%。RSI 31",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bill_com": {
     "ticker": "BILL",
@@ -1153,7 +1153,7 @@
     "market_cap_usd": 5.31,
     "view": "強勢上漲:1月 +13.45%、3月 +24.32%。距 52週高點 -7.3%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "biogen_leqembi": {
     "ticker": "BIIB",
@@ -1183,7 +1183,7 @@
     "market_cap_usd": 44.62,
     "view": "強勢但偏高:1月 +19.12%、RSI 73 超買。技術面強但宜等回檔。3月 +38.87%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "biomarin": {
     "ticker": "BMRN",
@@ -1212,7 +1212,7 @@
     "market_cap_usd": 13.19,
     "view": "強勢上漲:1月 +16.73%、3月 +2.53%。距 52週高點 -4.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "biontech_bntx": {
     "ticker": "BNTX",
@@ -1236,7 +1236,7 @@
     "market_cap_usd": 21.86,
     "view": "⚠ 趨勢轉弱:1週 -9.92% 跌破 200日均線。RSI 62。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "blackline": {
     "ticker": "BL",
@@ -1260,7 +1260,7 @@
     "market_cap_usd": 1.41,
     "view": "中性:1月 -9.9%、3月 -18.44%。RSI 50",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "blacksky": {
     "ticker": "BKSY",
@@ -1287,7 +1287,7 @@
     "market_cap_usd": 0.68,
     "view": "⚠ 下跌趨勢:1月 -31.54%、3月 -20.67%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bms_opdivo": {
     "ticker": "BMY",
@@ -1315,7 +1315,7 @@
     "market_cap_usd": 122.44,
     "view": "回檔整理:1週 -7.68%,價格仍在 200日均線之上。RSI 54,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "booz_allen": {
     "ticker": "BAH",
@@ -1346,7 +1346,7 @@
     "market_cap_usd": 12.75,
     "view": "強勢但偏高:1月 +24.54%、RSI 85 超買。技術面強但宜等回檔。3月 +36.79%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "boston_sci": {
     "ticker": "BSX",
@@ -1371,7 +1371,7 @@
     "market_cap_usd": 63.72,
     "view": "中性:1月 -2.59%、3月 -2.42%。RSI 61",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "broadcom": {
     "ticker": "AVGO",
@@ -1399,7 +1399,7 @@
     "market_cap_usd": 1674.59,
     "view": "中性:1月 1.62%、3月 1.95%。RSI 66",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "brookfield_renew": {
     "ticker": "BEPC",
@@ -1424,7 +1424,7 @@
     "market_cap_usd": 5.07,
     "view": "強勢但偏高:1月 +8.68%、RSI 82 超買。技術面強但宜等回檔。3月 +14.42%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "bwxt": {
     "ticker": "BWXT",
@@ -1448,7 +1448,7 @@
     "market_cap_usd": 11.53,
     "view": "區間整理:1月 0.37%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cadence": {
     "ticker": "CDNS",
@@ -1474,7 +1474,7 @@
     "market_cap_usd": 82.39,
     "view": "中性:1月 -8.8%、3月 7.61%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cameco": {
     "ticker": "CCJ",
@@ -1498,7 +1498,7 @@
     "market_cap_usd": 27.67,
     "view": "中性:1月 -14.29%、3月 -31.7%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "caribou": {
     "ticker": "CRBU",
@@ -1525,7 +1525,7 @@
     "market_cap_usd": 0.03,
     "view": "⚠ 下跌趨勢:1月 -24.55%、3月 -77.13%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "caterpillar": {
     "ticker": "CAT",
@@ -1551,7 +1551,7 @@
     "market_cap_usd": 242.52,
     "view": "⚠ 趨勢轉弱:1週 -9.62% 跌破 200日均線。RSI 55。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "catl": {
     "ticker": "300750.SZ",
@@ -1575,7 +1575,7 @@
     "market_cap_usd": 136.27,
     "view": "中性:1月 -14.03%、3月 -40.74%。RSI 34",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "celltrion": {
     "ticker": "068270.KS",
@@ -1604,7 +1604,7 @@
     "market_cap_usd": 37.38,
     "view": "強勢但偏高:1月 +3.82%、RSI 71 超買。技術面強但宜等回檔。3月 +18.79%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cgembio": {
     "ticker": "CCCC",
@@ -1630,7 +1630,7 @@
     "market_cap_usd": 0.45,
     "view": "強勢但偏高:1月 +19.38%、RSI 75 超買。技術面強但宜等回檔。3月 +0.58%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "chroma": {
     "ticker": "2360.TW",
@@ -1656,7 +1656,7 @@
     "market_cap_usd": 12.95,
     "view": "⚠ 趨勢轉弱:1週 -21.4% 跌破 200日均線。RSI 55。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cisco": {
     "ticker": "CSCO",
@@ -1686,7 +1686,7 @@
     "market_cap_usd": 463.55,
     "view": "強勢但偏高:1月 +16.69%、RSI 82 超買。技術面強但宜等回檔。3月 +7.25%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cloudflare": {
     "ticker": "NET",
@@ -1714,7 +1714,7 @@
     "market_cap_usd": 100.59,
     "view": "健康回檔:1週 -19.42% 但仍在長期上升趨勢,1年 +52.85%。RSI 57",
     "view_type": "healthy_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "coherent": {
     "ticker": "COHR",
@@ -1739,7 +1739,7 @@
     "market_cap_usd": 50.39,
     "view": "強勢上漲:1月 +9.09%、3月 +-4.0%。距 52週高點 -41.9%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cohu": {
     "ticker": "COHU",
@@ -1766,7 +1766,7 @@
     "market_cap_usd": 1.85,
     "view": "⚠ 趨勢轉弱:1週 -11.66% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "constellation": {
     "ticker": "CEG",
@@ -1790,7 +1790,7 @@
     "market_cap_usd": 79.44,
     "view": "⚠ 下跌趨勢:1月 -17.64%、3月 -14.47%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "corning": {
     "ticker": "GLW",
@@ -1814,7 +1814,7 @@
     "market_cap_usd": 87.76,
     "view": "⚠ 趨勢轉弱:1週 -9.78% 跌破 200日均線。RSI 55。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "credo": {
     "ticker": "CRDO",
@@ -1838,7 +1838,7 @@
     "market_cap_usd": 16.61,
     "view": "⚠ 趨勢轉弱:1週 -13.56% 跌破 200日均線。RSI 44。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "crispr_tx": {
     "ticker": "CRSP",
@@ -1862,7 +1862,7 @@
     "market_cap_usd": 4.17,
     "view": "中性:1月 -6.05%、3月 -18.84%。RSI 61",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "croda": {
     "ticker": "CRDA.L",
@@ -1888,10 +1888,10 @@
     "early_score": 1,
     "early_signal": false,
     "dist_from_52w_high": -2.2,
-    "market_cap_usd": 721.12,
+    "market_cap_usd": 721.68,
     "view": "強勢上漲:1月 +6.68%、3月 +27.07%。距 52週高點 -2.2%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "crowdstrike": {
     "ticker": "CRWD",
@@ -1919,7 +1919,7 @@
     "market_cap_usd": 238.48,
     "view": "健康回檔:1週 -13.43% 但仍在長期上升趨勢,1年 +83.37%。RSI 51",
     "view_type": "healthy_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cvs": {
     "ticker": "CVS",
@@ -1943,7 +1943,7 @@
     "market_cap_usd": 102.56,
     "view": "中性:1月 -10.46%、3月 -15.51%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "cymer": {
     "ticker": "ASML",
@@ -1969,7 +1969,7 @@
     "market_cap_usd": 506.1,
     "view": "中性:1月 -14.42%、3月 -16.53%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "dai_nippon": {
     "ticker": "7912.T",
@@ -1995,7 +1995,7 @@
     "market_cap_usd": 6.64,
     "view": "中性:1月 -7.13%、3月 -17.62%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "daiichi_enhertu": {
     "ticker": "4568.T",
@@ -2023,7 +2023,7 @@
     "market_cap_usd": 32.93,
     "view": "強勢但偏高:1月 +5.42%、RSI 71 超買。技術面強但宜等回檔。3月 +8.66%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "danaher": {
     "ticker": "DHR",
@@ -2052,7 +2052,7 @@
     "market_cap_usd": 156.44,
     "view": "突破前夕:MACD/量能轉強,RSI 52。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "dario": {
     "ticker": "DRIO",
@@ -2076,7 +2076,7 @@
     "market_cap_usd": 0.02,
     "view": "⚠ 趨勢轉弱:1週 -13.04% 跌破 200日均線。RSI 68。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "datadog": {
     "ticker": "DDOG",
@@ -2104,7 +2104,7 @@
     "market_cap_usd": 55.77,
     "view": "⚠ 趨勢轉弱:1週 -11.36% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "delta": {
     "ticker": "2308.TW",
@@ -2128,7 +2128,7 @@
     "market_cap_usd": 75.09,
     "view": "⚠ 趨勢轉弱:1週 -20.42% 跌破 200日均線。RSI 47。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "dexcom": {
     "ticker": "DXCM",
@@ -2157,7 +2157,7 @@
     "market_cap_usd": 28.96,
     "view": "突破前夕:MACD/量能轉強,RSI 48。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "docusign": {
     "ticker": "DOCU",
@@ -2185,7 +2185,7 @@
     "market_cap_usd": 15.31,
     "view": "穩健上升:1月 +2.23%、3月 +17.46%。RSI 60,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "doubleverify": {
     "ticker": "DV",
@@ -2247,7 +2247,7 @@
     "market_cap_usd": 5.16,
     "view": "強勢上漲:1月 +10.25%、3月 +-2.01%。距 52週高點 -7.3%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "dynatrace": {
     "ticker": "DT",
@@ -2274,7 +2274,7 @@
     "market_cap_usd": 13.18,
     "view": "回檔整理:1週 -7.55%,價格仍在 200日均線之上。RSI 58,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "eaton": {
     "ticker": "ETN",
@@ -2300,7 +2300,7 @@
     "market_cap_usd": 124.46,
     "view": "中性:1月 -11.16%、3月 -18.26%。RSI 53",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "editas": {
     "ticker": "EDIT",
@@ -2326,7 +2326,7 @@
     "market_cap_usd": 0.27,
     "view": "⚠ 下跌趨勢:1月 -26.05%、3月 -35.77%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "edwards": {
     "ticker": "EW",
@@ -2355,7 +2355,7 @@
     "market_cap_usd": 60.85,
     "view": "穩健上升:1月 +0.02%、3月 +23.75%。RSI 64,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "eight_x_eight": {
     "ticker": "EGHT",
@@ -2383,7 +2383,7 @@
     "market_cap_usd": 0.3,
     "view": "中性:1月 -11.3%、3月 10.27%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "eisai": {
     "ticker": "4523.T",
@@ -2411,7 +2411,7 @@
     "market_cap_usd": 9.42,
     "view": "強勢上漲:1月 +7.48%、3月 +18.5%。距 52週高點 -5.7%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "elastic": {
     "ticker": "ESTC",
@@ -2438,7 +2438,7 @@
     "market_cap_usd": 8.14,
     "view": "中性:1月 -11.81%、3月 -9.53%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "eoptolink": {
     "ticker": "300502.SZ",
@@ -2462,7 +2462,7 @@
     "market_cap_usd": 37.6,
     "view": "中性:1月 -12.44%、3月 -56.86%。RSI 50",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "equinix": {
     "ticker": "EQIX",
@@ -2488,7 +2488,7 @@
     "market_cap_usd": 97.58,
     "view": "中性:1月 -7.24%、3月 -0.8%。RSI 55",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "faraday": {
     "ticker": "3035.TW",
@@ -2515,7 +2515,7 @@
     "market_cap_usd": 1.34,
     "view": "中性:1月 -4.48%、3月 -3.4%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "figma": {
     "ticker": "FIG",
@@ -2539,7 +2539,7 @@
     "market_cap_usd": 7.13,
     "view": "⚠ 趨勢轉弱:1週 -11.98% 跌破 200日均線。RSI 49。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "first_solar": {
     "ticker": "FSLR",
@@ -2563,7 +2563,7 @@
     "market_cap_usd": 15.54,
     "view": "⚠ 下跌趨勢:1月 -18.84%、3月 -30.18%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "five9": {
     "ticker": "FIVN",
@@ -2590,7 +2590,7 @@
     "market_cap_usd": 1.85,
     "view": "中性:1月 -12.29%、3月 -22.46%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "fluence": {
     "ticker": "FLNC",
@@ -2614,7 +2614,7 @@
     "market_cap_usd": 0.72,
     "view": "區間整理:1月 -1.57%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "foghorn": {
     "ticker": "FHTX",
@@ -2640,7 +2640,7 @@
     "market_cap_usd": 0.12,
     "view": "⚠ 趨勢轉弱:1週 -12.39% 跌破 200日均線。RSI 60。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "fortinet": {
     "ticker": "FTNT",
@@ -2667,7 +2667,7 @@
     "market_cap_usd": 127.19,
     "view": "強勢但偏高:1月 +35.14%、RSI 76 超買。技術面強但宜等回檔。3月 +1.72%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "foxconn": {
     "ticker": "2317.TW",
@@ -2693,7 +2693,7 @@
     "market_cap_usd": 87.76,
     "view": "中性:1月 -14.17%、3月 -18.25%。RSI 50",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "garmin": {
     "ticker": "GRMN",
@@ -2720,7 +2720,7 @@
     "market_cap_usd": 53.08,
     "view": "中性:1月 -5.92%、3月 -1.38%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ge_health": {
     "ticker": "GEHC",
@@ -2748,7 +2748,7 @@
     "market_cap_usd": 35.45,
     "view": "中性:1月 -5.07%、3月 22.11%。RSI 43",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ge_vernova": {
     "ticker": "GEV",
@@ -2772,7 +2772,7 @@
     "market_cap_usd": 181.29,
     "view": "⚠ 趨勢轉弱:1週 -12.77% 跌破 200日均線。RSI 48。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "genmab": {
     "ticker": "GMAB.CO",
@@ -2802,7 +2802,7 @@
     "market_cap_usd": 34.63,
     "view": "強勢上漲:1月 +10.28%、3月 +81.07%。距 52週高點 -7.8%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "gilead_trodelvy": {
     "ticker": "GILD",
@@ -2831,7 +2831,7 @@
     "market_cap_usd": 206.18,
     "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ginkgo": {
     "ticker": "DNA",
@@ -2858,7 +2858,7 @@
     "market_cap_usd": 0.37,
     "view": "⚠ 下跌趨勢:1月 -33.95%、3月 -3.42%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "gitlab": {
     "ticker": "GTLB",
@@ -2885,7 +2885,7 @@
     "market_cap_usd": 8.05,
     "view": "回檔整理:1週 -9.19%,價格仍在 200日均線之上。RSI 61,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "globalfoundries": {
     "ticker": "GFS",
@@ -2911,7 +2911,7 @@
     "market_cap_usd": 20.58,
     "view": "中性:1月 -13.86%、3月 -15.01%。RSI 53",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "google": {
     "ticker": "GOOGL",
@@ -2937,7 +2937,7 @@
     "market_cap_usd": 1582.99,
     "view": "中性:1月 -8.31%、3月 -22.99%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "google_deepmind": {
     "ticker": "GOOGL",
@@ -2963,7 +2963,7 @@
     "market_cap_usd": 1582.99,
     "view": "中性:1月 -8.31%、3月 -22.99%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "google_jax": {
     "ticker": "GOOGL",
@@ -2989,7 +2989,7 @@
     "market_cap_usd": 1582.99,
     "view": "中性:1月 -8.31%、3月 -22.99%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "grail": {
     "ticker": "GRAL",
@@ -3017,7 +3017,7 @@
     "market_cap_usd": 4.52,
     "view": "⚠ 下跌趨勢:1月 -20.03%、3月 33.03%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "guardant": {
     "ticker": "GH",
@@ -3044,7 +3044,7 @@
     "market_cap_usd": 21.92,
     "view": "區間整理:1月 4.68%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "guc": {
     "ticker": "3443.TW",
@@ -3069,7 +3069,7 @@
     "market_cap_usd": 23.99,
     "view": "健康回檔:1週 -12.11% 但仍在長期上升趨勢,1年 +171.94%。RSI 58",
     "view_type": "healthy_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hims": {
     "ticker": "HIMS",
@@ -3091,7 +3091,7 @@
     "market_cap_usd": 2.92,
     "view": "⚠ 趨勢轉弱:1週 -13.18% 跌破 200日均線。RSI 32。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hitachi_hi_tech": {
     "ticker": "6501.T",
@@ -3116,7 +3116,7 @@
     "market_cap_usd": 145.64,
     "view": "強勢上漲:1月 +7.19%、3月 +-0.39%。距 52週高點 -11.3%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hoya": {
     "ticker": "7741.T",
@@ -3140,7 +3140,7 @@
     "market_cap_usd": 50.55,
     "view": "區間整理:1月 3.21%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hpe": {
     "ticker": "HPE",
@@ -3167,7 +3167,7 @@
     "market_cap_usd": 55.46,
     "view": "⚠ 下跌趨勢:1月 -15.84%、3月 -23.48%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hubbell": {
     "ticker": "HUBB",
@@ -3191,7 +3191,7 @@
     "market_cap_usd": 22.69,
     "view": "區間整理:1月 -2.83%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "hubspot": {
     "ticker": "HUBS",
@@ -3213,7 +3213,7 @@
     "market_cap_usd": 8.17,
     "view": "⚠ 趨勢轉弱:1週 -12.23% 跌破 200日均線。RSI 31。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "iberdrola": {
     "ticker": "IBE.MC",
@@ -3243,7 +3243,7 @@
     "market_cap_usd": 164.45,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ibiden": {
     "ticker": "4062.T",
@@ -3267,7 +3267,7 @@
     "market_cap_usd": 19.0,
     "view": "⚠ 趨勢轉弱:1週 -11.12% 跌破 200日均線。RSI 57。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "illumina": {
     "ticker": "ILMN",
@@ -3294,7 +3294,7 @@
     "market_cap_usd": 30.04,
     "view": "中性:1月 -6.71%、3月 -4.59%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "infineon": {
     "ticker": "IFX.DE",
@@ -3318,7 +3318,7 @@
     "market_cap_usd": 63.58,
     "view": "中性:1月 -12.85%、3月 -16.41%。RSI 42",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "innolight": {
     "ticker": "300308.SZ",
@@ -3342,7 +3342,7 @@
     "market_cap_usd": 69.62,
     "view": "⚠ 下跌趨勢:1月 -18.11%、3月 -53.54%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "intel": {
     "ticker": "INTC",
@@ -3368,7 +3368,7 @@
     "market_cap_usd": 290.46,
     "view": "中性:1月 -12.56%、3月 -43.77%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "intellia": {
     "ticker": "NTLA",
@@ -3392,7 +3392,7 @@
     "market_cap_usd": 1.4,
     "view": "⚠ 趨勢轉弱:1週 -10.44% 跌破 200日均線。RSI 50。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "intuitive": {
     "ticker": "ISRG",
@@ -3419,7 +3419,7 @@
     "market_cap_usd": 139.58,
     "view": "中性:1月 -10.42%、3月 6.54%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "inventec": {
     "ticker": "2356.TW",
@@ -3445,7 +3445,7 @@
     "market_cap_usd": 4.34,
     "view": "中性:1月 -14.27%、3月 -37.87%。RSI 53",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "iovance": {
     "ticker": "IOVA",
@@ -3471,7 +3471,7 @@
     "market_cap_usd": 3.01,
     "view": "⚠ 趨勢轉弱:1週 -9.22% 跌破 200日均線。RSI 41。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "irhythm": {
     "ticker": "IRTC",
@@ -3499,7 +3499,7 @@
     "market_cap_usd": 3.8,
     "view": "強勢但偏高:1月 +27.63%、RSI 78 超買。技術面強但宜等回檔。3月 +-1.34%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "iridium": {
     "ticker": "IRDM",
@@ -3527,7 +3527,7 @@
     "market_cap_usd": 4.84,
     "view": "強勢但偏高:1月 +-3.4%、RSI 71 超買。技術面強但宜等回檔。3月 +-0.76%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "jcet": {
     "ticker": "600584.SS",
@@ -3552,7 +3552,7 @@
     "market_cap_usd": 14.97,
     "view": "中性:1月 2.55%、3月 -19.02%。RSI 59",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "jnj_invokana": {
     "ticker": "JNJ",
@@ -3576,7 +3576,7 @@
     "market_cap_usd": 622.24,
     "view": "中性:1月 -7.36%、3月 -2.46%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "kaori": {
     "ticker": "8996.TW",
@@ -3601,7 +3601,7 @@
     "market_cap_usd": 3.42,
     "view": "中性:1月 -14.74%、3月 -9.67%。RSI 67",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "kilopass": {
     "ticker": "SNPS",
@@ -3629,7 +3629,7 @@
     "market_cap_usd": 83.36,
     "view": "中性:1月 -5.87%、3月 14.04%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "kla": {
     "ticker": "KLAC",
@@ -3653,7 +3653,7 @@
     "market_cap_usd": 185.15,
     "view": "中性:1月 -11.61%、3月 -15.83%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "klaviyo": {
     "ticker": "KVYO",
@@ -3677,7 +3677,7 @@
     "market_cap_usd": 2.59,
     "view": "回檔整理:1週 -16.23%,價格仍在 200日均線之上。RSI 38,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "kulicke_soffa": {
     "ticker": "KLIC",
@@ -3703,7 +3703,7 @@
     "market_cap_usd": 3.06,
     "view": "⚠ 下跌趨勢:1月 -20.96%、3月 -26.99%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "kymera": {
     "ticker": "KYMR",
@@ -3733,7 +3733,7 @@
     "market_cap_usd": 15.11,
     "view": "淺幅回檔:1週 -11.19% 但仍在 50日均線之上,趨勢未破。RSI 70",
     "view_type": "shallow_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "l3harris": {
     "ticker": "LHX",
@@ -3758,7 +3758,7 @@
     "market_cap_usd": 49.51,
     "view": "強勢但偏高:1月 +-3.42%、RSI 74 超買。技術面強但宜等回檔。3月 +7.31%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lam_research": {
     "ticker": "LRCX",
@@ -3782,7 +3782,7 @@
     "market_cap_usd": 227.54,
     "view": "⚠ 下跌趨勢:1月 -22.66%、3月 -33.22%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lantheus": {
     "ticker": "LNTH",
@@ -3812,7 +3812,7 @@
     "market_cap_usd": 6.68,
     "view": "突破前夕:MACD/量能轉強,RSI 50。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lattice": {
     "ticker": "LSCC",
@@ -3841,7 +3841,7 @@
     "market_cap_usd": 21.2,
     "view": "強勢但偏高:1月 +21.39%、RSI 76 超買。技術面強但宜等回檔。3月 +39.93%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "legalzoom": {
     "ticker": "LZ",
@@ -3866,7 +3866,7 @@
     "market_cap_usd": 0.71,
     "view": "中性:1月 -11.2%、3月 -31.85%。RSI 45",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "legend": {
     "ticker": "LEGN",
@@ -3890,7 +3890,7 @@
     "market_cap_usd": 3.26,
     "view": "⚠ 趨勢轉弱:1週 -12.89% 跌破 200日均線。RSI 58。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lifestance": {
     "ticker": "LFST",
@@ -3920,7 +3920,7 @@
     "market_cap_usd": 5.47,
     "view": "突破前夕:MACD/量能轉強,RSI 56。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lilly_mech": {
     "ticker": "LLY",
@@ -3949,7 +3949,7 @@
     "market_cap_usd": 1224.65,
     "view": "中性:1月 -4.23%、3月 20.93%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lipoid_evo": {
     "ticker": "EVK.DE",
@@ -3976,7 +3976,7 @@
     "market_cap_usd": 9.18,
     "view": "中性:1月 -12.81%、3月 4.99%。RSI 48",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "liteon": {
     "ticker": "2301.TW",
@@ -4003,7 +4003,7 @@
     "market_cap_usd": 13.5,
     "view": "⚠ 趨勢轉弱:1週 -9.86% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lockheed": {
     "ticker": "LMT",
@@ -4031,7 +4031,7 @@
     "market_cap_usd": 140.99,
     "view": "強勢但偏高:1月 +0.64%、RSI 72 超買。技術面強但宜等回檔。3月 +15.98%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lonza": {
     "ticker": "LONN.SW",
@@ -4061,7 +4061,7 @@
     "market_cap_usd": 56.12,
     "view": "強勢但偏高:1月 +4.05%、RSI 75 超買。技術面強但宜等回檔。3月 +29.0%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "lumentum": {
     "ticker": "LITE",
@@ -4085,7 +4085,7 @@
     "market_cap_usd": 52.12,
     "view": "中性:1月 -11.31%、3月 -31.17%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "macronix": {
     "ticker": "2337.TW",
@@ -4109,7 +4109,7 @@
     "market_cap_usd": 3.68,
     "view": "⚠ 趨勢轉弱:1週 -14.48% 跌破 200日均線。RSI 50。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "madrigal": {
     "ticker": "MDGL",
@@ -4134,7 +4134,7 @@
     "market_cap_usd": 10.96,
     "view": "強勢但偏高:1月 +8.95%、RSI 79 超買。技術面強但宜等回檔。3月 +-12.64%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "magnite": {
     "ticker": "MGNI",
@@ -4164,7 +4164,7 @@
     "market_cap_usd": 4.47,
     "view": "強勢但偏高:1月 +6.64%、RSI 94 超買。技術面強但宜等回檔。3月 +30.66%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "marvell": {
     "ticker": "MRVL",
@@ -4188,7 +4188,7 @@
     "market_cap_usd": 130.7,
     "view": "中性:1月 -11.81%、3月 -31.96%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "mchp": {
     "ticker": "MCHP",
@@ -4212,7 +4212,7 @@
     "market_cap_usd": 32.38,
     "view": "區間整理:1月 -3.44%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "mediatek": {
     "ticker": "2454.TW",
@@ -4238,7 +4238,7 @@
     "market_cap_usd": 168.48,
     "view": "⚠ 趨勢轉弱:1週 -9.48% 跌破 200日均線。RSI 46。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "medtronic_hugo": {
     "ticker": "MDT",
@@ -4264,7 +4264,7 @@
     "market_cap_usd": 116.79,
     "view": "中性:1月 -10.15%、3月 -1.87%。RSI 26",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "merck_kgaa": {
     "ticker": "MRK.DE",
@@ -4293,7 +4293,7 @@
     "market_cap_usd": 21.37,
     "view": "穩健上升:1月 +3.71%、3月 +17.38%。RSI 60,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "merck_steglatro": {
     "ticker": "MRK",
@@ -4320,7 +4320,7 @@
     "market_cap_usd": 343.09,
     "view": "中性:1月 -5.44%、3月 -3.35%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "meta": {
     "ticker": "META",
@@ -4348,7 +4348,7 @@
     "market_cap_usd": 1522.1,
     "view": "強勢但偏高:1月 +9.32%、RSI 80 超買。技術面強但宜等回檔。3月 +3.35%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "meta_ai": {
     "ticker": "META",
@@ -4376,7 +4376,7 @@
     "market_cap_usd": 1522.1,
     "view": "強勢但偏高:1月 +9.32%、RSI 80 超買。技術面強但宜等回檔。3月 +3.35%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "mhi": {
     "ticker": "7011.T",
@@ -4400,7 +4400,7 @@
     "market_cap_usd": 62.77,
     "view": "區間整理:1月 -3.86%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "micron": {
     "ticker": "MU",
@@ -4425,7 +4425,7 @@
     "market_cap_usd": 858.86,
     "view": "中性:1月 -6.72%、3月 -18.09%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "microsoft": {
     "ticker": "MSFT",
@@ -4451,7 +4451,7 @@
     "market_cap_usd": 3266.86,
     "view": "⚠ 下跌趨勢:1月 -15.42%、3月 -12.79%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "moderna_mrna4157": {
     "ticker": "MRNA",
@@ -4480,7 +4480,7 @@
     "market_cap_usd": 95.13,
     "view": "中性:1月 -5.46%、3月 60.28%。RSI 66",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "modine": {
     "ticker": "MOD",
@@ -4509,7 +4509,7 @@
     "market_cap_usd": 13.46,
     "view": "強勢但偏高:1月 +137.18%、RSI 91 超買。技術面強但宜等回檔。3月 +38.87%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "mongodb": {
     "ticker": "MDB",
@@ -4536,7 +4536,7 @@
     "market_cap_usd": 20.32,
     "view": "⚠ 下跌趨勢:1月 -25.39%、3月 -34.01%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "mps": {
     "ticker": "MPWR",
@@ -4561,7 +4561,7 @@
     "market_cap_usd": 66.38,
     "view": "中性:1月 -7.94%、3月 19.24%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "munters": {
     "ticker": "MTRS.ST",
@@ -4588,7 +4588,7 @@
     "market_cap_usd": 2.35,
     "view": "中性:1月 -1.75%、3月 -1.45%。RSI 50",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "myrg": {
     "ticker": "MYRG",
@@ -4612,7 +4612,7 @@
     "market_cap_usd": 4.27,
     "view": "區間整理:1月 -2.4%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nan_ya_pcb": {
     "ticker": "8046.TW",
@@ -4638,7 +4638,7 @@
     "market_cap_usd": 10.82,
     "view": "⚠ 趨勢轉弱:1週 -26.27% 跌破 200日均線。RSI 41。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "natera": {
     "ticker": "NTRA",
@@ -4665,7 +4665,7 @@
     "market_cap_usd": 41.2,
     "view": "中性:1月 -11.15%、3月 -16.86%。RSI 55",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "neophotonics": {
     "ticker": "LITE",
@@ -4689,7 +4689,7 @@
     "market_cap_usd": 52.12,
     "view": "中性:1月 -11.31%、3月 -31.17%。RSI 63",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nextera": {
     "ticker": "NEE",
@@ -4711,7 +4711,7 @@
     "market_cap_usd": 167.87,
     "view": "中性:1月 -6.24%、3月 -1.23%。RSI 38",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "northrop": {
     "ticker": "NOC",
@@ -4736,7 +4736,7 @@
     "market_cap_usd": 80.76,
     "view": "強勢但偏高:1月 +3.64%、RSI 72 超買。技術面強但宜等回檔。3月 +8.27%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "novartis_olpa": {
     "ticker": "NVS",
@@ -4765,7 +4765,7 @@
     "market_cap_usd": 286.52,
     "view": "突破前夕:MACD/量能轉強,RSI 52。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "novo_mech": {
     "ticker": "NVO",
@@ -4790,7 +4790,7 @@
     "market_cap_usd": 135.44,
     "view": "強勢但偏高:1月 +-1.02%、RSI 70 超買。技術面強但宜等回檔。3月 +-6.4%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nurix": {
     "ticker": "NRIX",
@@ -4816,7 +4816,7 @@
     "market_cap_usd": 1.71,
     "view": "強勢但偏高:1月 +-4.23%、RSI 72 超買。技術面強但宜等回檔。3月 +-38.71%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nuscale": {
     "ticker": "SMR",
@@ -4838,7 +4838,7 @@
     "market_cap_usd": 1.12,
     "view": "⚠ 趨勢轉弱:1週 -23.03% 跌破 200日均線。RSI 36。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nvidia": {
     "ticker": "NVDA",
@@ -4864,7 +4864,7 @@
     "market_cap_usd": 3079.47,
     "view": "⚠ 下跌趨勢:1月 -26.48%、3月 -39.45%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nvidia_nemo": {
     "ticker": "NVDA",
@@ -4890,7 +4890,7 @@
     "market_cap_usd": 3079.47,
     "view": "⚠ 下跌趨勢:1月 -26.48%、3月 -39.45%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nvidia_triton": {
     "ticker": "NVDA",
@@ -4916,7 +4916,7 @@
     "market_cap_usd": 3079.47,
     "view": "⚠ 下跌趨勢:1月 -26.48%、3月 -39.45%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "nxp": {
     "ticker": "NXPI",
@@ -4944,7 +4944,7 @@
     "market_cap_usd": 63.52,
     "view": "中性:1月 -6.12%、3月 13.34%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "oklo": {
     "ticker": "OKLO",
@@ -4968,7 +4968,7 @@
     "market_cap_usd": null,
     "view": "⚠ 下跌趨勢:1月 -29.89%、3月 -49.93%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "okta": {
     "ticker": "OKTA",
@@ -4995,7 +4995,7 @@
     "market_cap_usd": 32.68,
     "view": "健康回檔:1週 -14.41% 但仍在長期上升趨勢,1年 +116.79%。RSI 51",
     "view_type": "healthy_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "omada": {
     "ticker": "OMDA",
@@ -5019,7 +5019,7 @@
     "market_cap_usd": 0.7,
     "view": "⚠ 趨勢轉弱:1週 -11.37% 跌破 200日均線。RSI 42。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "oneweb": {
     "ticker": "ETL.PA",
@@ -5043,7 +5043,7 @@
     "market_cap_usd": 2.15,
     "view": "中性:1月 -5.73%、3月 -5.86%。RSI 57",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "onto_innovation": {
     "ticker": "ONTO",
@@ -5069,7 +5069,7 @@
     "market_cap_usd": 8.46,
     "view": "⚠ 下跌趨勢:1月 -19.87%、3月 -31.1%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "oracle": {
     "ticker": "ORCL",
@@ -5094,7 +5094,7 @@
     "market_cap_usd": 302.98,
     "view": "⚠ 下跌趨勢:1月 -24.3%、3月 -32.63%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "palantir": {
     "ticker": "PLTR",
@@ -5121,7 +5121,7 @@
     "market_cap_usd": 414.81,
     "view": "強勢但偏高:1月 +4.31%、RSI 75 超買。技術面強但宜等回檔。3月 +3.76%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "palo_alto": {
     "ticker": "PANW",
@@ -5150,7 +5150,7 @@
     "market_cap_usd": 361.09,
     "view": "強勢但偏高:1月 +31.5%、RSI 74 超買。技術面強但宜等回檔。3月 +17.62%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "pfizer_oral": {
     "ticker": "PFE",
@@ -5177,7 +5177,7 @@
     "market_cap_usd": 158.57,
     "view": "中性:1月 -5.53%、3月 1.83%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "philips_health": {
     "ticker": "PHG",
@@ -5204,7 +5204,7 @@
     "market_cap_usd": 27.49,
     "view": "中性:1月 -6.89%、3月 12.12%。RSI 46",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "photronics": {
     "ticker": "PLAB",
@@ -5226,7 +5226,7 @@
     "market_cap_usd": 1.16,
     "view": "⚠ 趨勢轉弱:1週 -25.45% 跌破 200日均線。RSI 38。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "planet_labs": {
     "ticker": "PL",
@@ -5253,7 +5253,7 @@
     "market_cap_usd": 4.03,
     "view": "⚠ 下跌趨勢:1月 -17.36%、3月 -26.85%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "polypeptide": {
     "ticker": "PPGN.SW",
@@ -5279,7 +5279,7 @@
     "market_cap_usd": 1.63,
     "view": "強勢上漲:1月 +5.32%、3月 +-3.41%。距 52週高點 -15.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "prime_med": {
     "ticker": "PRME",
@@ -5308,7 +5308,7 @@
     "market_cap_usd": 0.93,
     "view": "淺幅回檔:1週 -13.25% 但仍在 50日均線之上,趨勢未破。RSI 60",
     "view_type": "shallow_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "procore": {
     "ticker": "PCOR",
@@ -5338,7 +5338,7 @@
     "market_cap_usd": 11.27,
     "view": "中性:1月 -2.85%、3月 32.73%。RSI 61",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "pubmatic": {
     "ticker": "PUBM",
@@ -5369,7 +5369,7 @@
     "market_cap_usd": 0.86,
     "view": "強勢但偏高:1月 +24.3%、RSI 78 超買。技術面強但宜等回檔。3月 +37.19%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "qiagen": {
     "ticker": "QGEN",
@@ -5396,7 +5396,7 @@
     "market_cap_usd": 10.04,
     "view": "中性:1月 -3.3%、3月 16.14%。RSI 36",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "qualcomm": {
     "ticker": "QCOM",
@@ -5422,7 +5422,7 @@
     "market_cap_usd": 166.55,
     "view": "中性:1月 -11.36%、3月 -13.12%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "quanta": {
     "ticker": "2382.TW",
@@ -5448,7 +5448,7 @@
     "market_cap_usd": 32.45,
     "view": "中性:1月 -6.1%、3月 -23.54%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "rambus": {
     "ticker": "RMBS",
@@ -5474,7 +5474,7 @@
     "market_cap_usd": 8.86,
     "view": "區間整理:1月 -3.1%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "recursion_rxrx": {
     "ticker": "RXRX",
@@ -5499,7 +5499,7 @@
     "market_cap_usd": 1.74,
     "view": "⚠ 趨勢轉弱:1週 -13.08% 跌破 200日均線。RSI 59。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "regeneron_muscle": {
     "ticker": "REGN",
@@ -5529,7 +5529,7 @@
     "market_cap_usd": 105.81,
     "view": "強勢但偏高:1月 +8.63%、RSI 77 超買。技術面強但宜等回檔。3月 +31.3%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "regenxbio": {
     "ticker": "RGNX",
@@ -5555,7 +5555,7 @@
     "market_cap_usd": 0.48,
     "view": "中性:1月 -13.46%、3月 -15.65%。RSI 52",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "relay_tx": {
     "ticker": "RLAY",
@@ -5584,7 +5584,7 @@
     "market_cap_usd": 4.26,
     "view": "中性:1月 -2.13%、3月 1.26%。RSI 69",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "renesas": {
     "ticker": "6723.T",
@@ -5608,7 +5608,7 @@
     "market_cap_usd": 29.85,
     "view": "中性:1月 -9.69%、3月 -22.45%。RSI 57",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "resonac": {
     "ticker": "4004.T",
@@ -5632,7 +5632,7 @@
     "market_cap_usd": 15.07,
     "view": "中性:1月 2.03%、3月 -22.59%。RSI 58",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "revolution": {
     "ticker": "RVMD",
@@ -5659,7 +5659,7 @@
     "market_cap_usd": 38.69,
     "view": "區間整理:1月 -1.01%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ringcentral": {
     "ticker": "RNG",
@@ -5686,7 +5686,7 @@
     "market_cap_usd": 5.06,
     "view": "回檔整理:1週 -8.32%,價格仍在 200日均線之上。RSI 52,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "roche_oral": {
     "ticker": "RHHBY",
@@ -5713,7 +5713,7 @@
     "market_cap_usd": 312.69,
     "view": "中性:1月 -6.49%、3月 3.36%。RSI 41",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "rocket_lab": {
     "ticker": "RKLB",
@@ -5737,7 +5737,7 @@
     "market_cap_usd": 35.29,
     "view": "⚠ 下跌趨勢:1月 -15.59%、3月 -10.73%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "roku": {
     "ticker": "ROKU",
@@ -5793,7 +5793,7 @@
     "market_cap_usd": 135.42,
     "view": "⚠ 下跌趨勢:1月 -24.52%、3月 -36.46%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "samsung": {
     "ticker": "005930.KS",
@@ -5817,7 +5817,7 @@
     "market_cap_usd": 758.72,
     "view": "⚠ 下跌趨勢:1月 -15.43%、3月 -33.6%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "samsung_bio": {
     "ticker": "207940.KS",
@@ -5845,7 +5845,7 @@
     "market_cap_usd": 53.03,
     "view": "強勢但偏高:1月 +-0.14%、RSI 74 超買。技術面強但宜等回檔。3月 +-0.34%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "samsung_health": {
     "ticker": "005930.KS",
@@ -5869,7 +5869,7 @@
     "market_cap_usd": 758.72,
     "view": "⚠ 下跌趨勢:1月 -15.43%、3月 -33.6%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "samsung_lsi": {
     "ticker": "005930.KS",
@@ -5893,7 +5893,7 @@
     "market_cap_usd": 758.72,
     "view": "⚠ 下跌趨勢:1月 -15.43%、3月 -33.6%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sanofi_glp1": {
     "ticker": "SNY",
@@ -5921,7 +5921,7 @@
     "market_cap_usd": 126.86,
     "view": "強勢但偏高:1月 +9.09%、RSI 72 超買。技術面強但宜等回檔。3月 +21.92%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sap": {
     "ticker": "SAP",
@@ -5948,7 +5948,7 @@
     "market_cap_usd": 226.72,
     "view": "⚠ 下跌趨勢:1月 -16.09%、3月 -10.01%。尚有 200日均線支撐",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sarepta": {
     "ticker": "SRPT",
@@ -5972,7 +5972,7 @@
     "market_cap_usd": 1.5,
     "view": "⚠ 下跌趨勢:1月 -15.95%、3月 -32.98%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "schneider": {
     "ticker": "SU.PA",
@@ -5996,7 +5996,7 @@
     "market_cap_usd": 142.92,
     "view": "中性:1月 -7.68%、3月 -17.91%。RSI 42",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "scholar_rock": {
     "ticker": "SRRK",
@@ -6022,7 +6022,7 @@
     "market_cap_usd": 5.83,
     "view": "⚠ 趨勢轉弱:1週 -12.45% 跌破 200日均線。RSI 49。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "schrodinger": {
     "ticker": "SDGR",
@@ -6048,7 +6048,7 @@
     "market_cap_usd": 1.49,
     "view": "回檔整理:1週 -11.07%,價格仍在 200日均線之上。RSI 49,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "senseonics": {
     "ticker": "SENS",
@@ -6078,7 +6078,7 @@
     "market_cap_usd": 0.59,
     "view": "突破前夕:MACD/量能轉強,RSI 69。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sentinelone": {
     "ticker": "S",
@@ -6108,7 +6108,7 @@
     "market_cap_usd": 10.63,
     "view": "強勢但偏高:1月 +30.66%、RSI 77 超買。技術面強但宜等回檔。3月 +37.42%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "servicenow": {
     "ticker": "NOW",
@@ -6134,7 +6134,7 @@
     "market_cap_usd": 78.41,
     "view": "⚠ 趨勢轉弱:1週 -10.55% 跌破 200日均線。RSI 28。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "shin_etsu": {
     "ticker": "4063.T",
@@ -6158,7 +6158,7 @@
     "market_cap_usd": 61.43,
     "view": "中性:1月 -4.26%、3月 -5.73%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "shopify": {
     "ticker": "SHOP",
@@ -6187,7 +6187,7 @@
     "market_cap_usd": 194.9,
     "view": "強勢但偏高:1月 +8.05%、RSI 77 超買。技術面強但宜等回檔。3月 +20.46%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "siemens_eda": {
     "ticker": "SIE.DE",
@@ -6213,7 +6213,7 @@
     "market_cap_usd": 213.92,
     "view": "中性:1月 -7.67%、3月 0.5%。RSI 46",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "siemens_energy": {
     "ticker": "ENR.DE",
@@ -6237,7 +6237,7 @@
     "market_cap_usd": 112.65,
     "view": "中性:1月 -7.17%、3月 -7.5%。RSI 46",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "siemens_health": {
     "ticker": "SHL.DE",
@@ -6267,7 +6267,7 @@
     "market_cap_usd": 52.39,
     "view": "突破前夕:MACD/量能轉強,RSI 54。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "siltronic": {
     "ticker": "WAF.DE",
@@ -6289,7 +6289,7 @@
     "market_cap_usd": 1.73,
     "view": "中性:1月 -13.97%、3月 -28.21%。RSI 39",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sk_hynix": {
     "ticker": "000660.KS",
@@ -6313,7 +6313,7 @@
     "market_cap_usd": 620.63,
     "view": "中性:1月 -5.3%、3月 -36.02%。RSI 56",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "smith_n": {
     "ticker": "SNN",
@@ -6340,7 +6340,7 @@
     "market_cap_usd": 13.22,
     "view": "穩健上升:1月 +2.35%、3月 +13.19%。RSI 67,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "snowflake": {
     "ticker": "SNOW",
@@ -6368,7 +6368,7 @@
     "market_cap_usd": 93.49,
     "view": "回檔整理:1週 -9.61%,價格仍在 200日均線之上。RSI 54,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "socionext": {
     "ticker": "6526.T",
@@ -6392,7 +6392,7 @@
     "market_cap_usd": 1.81,
     "view": "中性:1月 -6.72%、3月 -15.59%。RSI 55",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "spil": {
     "ticker": "3711.TW",
@@ -6419,7 +6419,7 @@
     "market_cap_usd": 65.49,
     "view": "⚠ 趨勢轉弱:1週 -15.37% 跌破 200日均線。RSI 51。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "spire": {
     "ticker": "SPIR",
@@ -6443,7 +6443,7 @@
     "market_cap_usd": 0.27,
     "view": "⚠ 趨勢轉弱:1週 -14.16% 跌破 200日均線。RSI 44。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "splunk_cisco": {
     "ticker": "CSCO",
@@ -6473,7 +6473,7 @@
     "market_cap_usd": 463.55,
     "view": "強勢但偏高:1月 +16.69%、RSI 82 超買。技術面強但宜等回檔。3月 +7.25%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "stem": {
     "ticker": "STEM",
@@ -6499,7 +6499,7 @@
     "market_cap_usd": 0.01,
     "view": "⚠ 趨勢轉弱:1週 -50.96% 跌破 200日均線。RSI 53。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "stryker_robot": {
     "ticker": "SYK",
@@ -6523,7 +6523,7 @@
     "market_cap_usd": 114.44,
     "view": "中性:1月 -5.7%、3月 6.99%。RSI 44",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "sumco": {
     "ticker": "3436.T",
@@ -6547,7 +6547,7 @@
     "market_cap_usd": 4.54,
     "view": "區間整理:1月 0.31%。等待方向訊號。在 50日均線下方需警戒",
     "view_type": "consolidation",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "supermicro": {
     "ticker": "SMCI",
@@ -6571,7 +6571,7 @@
     "market_cap_usd": 14.23,
     "view": "⚠ 趨勢轉弱:1週 -12.03% 跌破 200日均線。RSI 50。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "synopsys": {
     "ticker": "SNPS",
@@ -6599,7 +6599,7 @@
     "market_cap_usd": 83.36,
     "view": "中性:1月 -5.87%、3月 14.04%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tandem": {
     "ticker": "TNDM",
@@ -6624,7 +6624,7 @@
     "market_cap_usd": 1.1,
     "view": "⚠ 下跌趨勢:1月 -16.25%、3月 -6.48%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "te_connectivity": {
     "ticker": "TEL",
@@ -6651,7 +6651,7 @@
     "market_cap_usd": 59.12,
     "view": "中性:1月 -5.67%、3月 1.77%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "teladoc": {
     "ticker": "TDOC",
@@ -6680,7 +6680,7 @@
     "market_cap_usd": 1.39,
     "view": "中性:1月 -14.77%、3月 17.23%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "telix": {
     "ticker": "TLX",
@@ -6704,7 +6704,7 @@
     "market_cap_usd": 2.77,
     "view": "⚠ 趨勢轉弱:1週 -11.94% 跌破 200日均線。RSI 47。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tempus_lb": {
     "ticker": "TEM",
@@ -6731,7 +6731,7 @@
     "market_cap_usd": 9.76,
     "view": "⚠ 趨勢轉弱:1週 -12.74% 跌破 200日均線。RSI 52。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "teradata": {
     "ticker": "TDC",
@@ -6757,7 +6757,7 @@
     "market_cap_usd": 2.94,
     "view": "回檔整理:1週 -10.74%,價格仍在 200日均線之上。RSI 37,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "teradyne": {
     "ticker": "TER",
@@ -6781,7 +6781,7 @@
     "market_cap_usd": 35.25,
     "view": "⚠ 下跌趨勢:1月 -15.0%、3月 -31.38%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tesla": {
     "ticker": "TSLA",
@@ -6808,7 +6808,7 @@
     "market_cap_usd": 1380.18,
     "view": "⚠ 趨勢轉弱:1週 -14.97% 跌破 200日均線。RSI 51。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "teva_ajovy": {
     "ticker": "TEVA",
@@ -6834,7 +6834,7 @@
     "market_cap_usd": 43.45,
     "view": "回檔整理:1週 -7.75%,價格仍在 200日均線之上。RSI 37,觀望為宜",
     "view_type": "pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "texas_instruments": {
     "ticker": "TXN",
@@ -6861,7 +6861,7 @@
     "market_cap_usd": 252.06,
     "view": "中性:1月 -10.96%、3月 5.23%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "thermo_glp": {
     "ticker": "TMO",
@@ -6889,7 +6889,7 @@
     "market_cap_usd": 248.74,
     "view": "中性:1月 -6.46%、3月 9.49%。RSI 51",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ti": {
     "ticker": "TXN",
@@ -6916,7 +6916,7 @@
     "market_cap_usd": 252.06,
     "view": "中性:1月 -10.96%、3月 5.23%。RSI 54",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "toast": {
     "ticker": "TOST",
@@ -6944,7 +6944,7 @@
     "market_cap_usd": 17.23,
     "view": "中性:1月 -2.67%、3月 -0.3%。RSI 59",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tokyo_electron": {
     "ticker": "8035.T",
@@ -6968,7 +6968,7 @@
     "market_cap_usd": 107.77,
     "view": "⚠ 趨勢轉弱:1週 -9.89% 跌破 200日均線。RSI 45。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "toppan": {
     "ticker": "7911.T",
@@ -6994,7 +6994,7 @@
     "market_cap_usd": 6.38,
     "view": "中性:1月 -9.51%、3月 -28.82%。RSI 62",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tower_semi": {
     "ticker": "TSEM",
@@ -7018,7 +7018,7 @@
     "market_cap_usd": 14.63,
     "view": "⚠ 下跌趨勢:1月 -18.9%、3月 -32.58%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "trade_desk": {
     "ticker": "TTD",
@@ -7045,7 +7045,7 @@
     "market_cap_usd": 6.39,
     "view": "中性:1月 -6.95%、3月 -0.67%。RSI 64",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "travere": {
     "ticker": "TVTX",
@@ -7071,7 +7071,7 @@
     "market_cap_usd": 5.32,
     "view": "強勢但偏高:1月 +6.59%、RSI 72 超買。技術面強但宜等回檔。3月 +-15.69%",
     "view_type": "extended",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tsmc": {
     "ticker": "2330.TW",
@@ -7097,7 +7097,7 @@
     "market_cap_usd": 1577.77,
     "view": "⚠ 趨勢轉弱:1週 -10.77% 跌破 200日均線。RSI 49。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "twilio": {
     "ticker": "TWLO",
@@ -7123,7 +7123,7 @@
     "market_cap_usd": 25.61,
     "view": "⚠ 趨勢轉弱:1週 -12.31% 跌破 200日均線。RSI 45。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "tyler_tech": {
     "ticker": "TYL",
@@ -7151,7 +7151,7 @@
     "market_cap_usd": 16.45,
     "view": "中性:1月 -2.79%、3月 15.04%。RSI 57",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "ucb_bimzelx": {
     "ticker": "UCB.BR",
@@ -7181,7 +7181,7 @@
     "market_cap_usd": 61.7,
     "view": "穩健上升:1月 +1.86%、3月 +43.26%。RSI 68,可繼續持有",
     "view_type": "steady",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "umc": {
     "ticker": "2303.TW",
@@ -7205,7 +7205,7 @@
     "market_cap_usd": 31.65,
     "view": "⚠ 下跌趨勢:1月 -17.43%、3月 -41.06%。已破 200日均線",
     "view_type": "downtrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "unimicron": {
     "ticker": "3037.TW",
@@ -7232,7 +7232,7 @@
     "market_cap_usd": 30.04,
     "view": "⚠ 趨勢轉弱:1週 -23.35% 跌破 200日均線。RSI 54。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "veeva": {
     "ticker": "VEEV",
@@ -7259,7 +7259,7 @@
     "market_cap_usd": 42.84,
     "view": "中性:1月 -13.17%、3月 -0.4%。RSI 49",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "veracyte": {
     "ticker": "VCYT",
@@ -7284,7 +7284,7 @@
     "market_cap_usd": 2.4,
     "view": "強勢上漲:1月 +18.68%、3月 +-27.69%。距 52週高點 -51.1%,動能延續",
     "view_type": "strong_uptrend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "vertex_ckd": {
     "ticker": "VRTX",
@@ -7313,7 +7313,7 @@
     "market_cap_usd": 132.19,
     "view": "突破前夕:MACD/量能轉強,RSI 52。早期介入機會",
     "view_type": "breakout_setup",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "vertiv": {
     "ticker": "VRT",
@@ -7339,7 +7339,7 @@
     "market_cap_usd": 66.34,
     "view": "⚠ 趨勢轉弱:1週 -10.05% 跌破 200日均線。RSI 52。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "veru": {
     "ticker": "VERU",
@@ -7363,7 +7363,7 @@
     "market_cap_usd": 0.03,
     "view": "⚠ 趨勢轉弱:1週 -14.08% 跌破 200日均線。RSI 41。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "vicor": {
     "ticker": "VICR",
@@ -7389,7 +7389,7 @@
     "market_cap_usd": 4.38,
     "view": "⚠ 趨勢轉弱:1週 -9.53% 跌破 200日均線。RSI 51。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "vistra": {
     "ticker": "VST",
@@ -7413,7 +7413,7 @@
     "market_cap_usd": 42.58,
     "view": "中性:1月 -5.99%、3月 -10.71%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "weightwatchers": {
     "ticker": "WW",
@@ -7439,7 +7439,7 @@
     "market_cap_usd": 0.08,
     "view": "⚠ 趨勢轉弱:1週 -14.96% 跌破 200日均線。RSI 55。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "wistron": {
     "ticker": "3231.TW",
@@ -7466,7 +7466,7 @@
     "market_cap_usd": 15.47,
     "view": "⚠ 趨勢轉弱:1週 -9.15% 跌破 200日均線。RSI 50。需確認支撐",
     "view_type": "broken_trend",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "workday": {
     "ticker": "WDAY",
@@ -7492,7 +7492,7 @@
     "market_cap_usd": 31.81,
     "view": "中性:1月 -14.21%、3月 -15.56%。RSI 39",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "wuxi_bio": {
     "ticker": "2269.HK",
@@ -7517,7 +7517,7 @@
     "market_cap_usd": 23.69,
     "view": "中性:1月 -7.82%、3月 -4.13%。RSI 57",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "zimmer_rosa": {
     "ticker": "ZBH",
@@ -7546,7 +7546,7 @@
     "market_cap_usd": 20.19,
     "view": "中性:1月 -0.73%、3月 10.8%。RSI 61",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "zoom": {
     "ticker": "ZM",
@@ -7571,7 +7571,7 @@
     "market_cap_usd": 22.78,
     "view": "中性:1月 -10.81%、3月 -8.27%。RSI 60",
     "view_type": "neutral",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "zscaler": {
     "ticker": "ZS",
@@ -7599,6 +7599,6 @@
     "market_cap_usd": 42.34,
     "view": "淺幅回檔:1週 -13.12% 但仍在 50日均線之上,趨勢未破。RSI 67",
     "view_type": "shallow_pullback",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   }
 }
